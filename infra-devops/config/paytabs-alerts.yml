@@ -1,0 +1,12 @@
+groups:
+  - name: infrastructure
+    rules:
+      - alert: NginxDown
+        expr: node_systemd_unit_state{name="nginx.service",state="active"} == 0
+        for: 1m
+      - alert: ExporterDown
+        expr: up{job="linux"} == 0
+        for: 1m
+      - alert: LowDiskSpace
+        expr: node_filesystem_avail_bytes{mountpoint="/"} / node_filesystem_size_bytes{mountpoint="/"} < 0.15
+        for: 5m

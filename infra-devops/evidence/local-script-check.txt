@@ -1,0 +1,19 @@
+bash -n healthcheck.sh: PASS
+Local development container only; not VM evidence
+Server Health Report
+----------------------
+Hostname : b6d7a1f01c1a
+Uptime : up 5 minutes
+Memory Usage : 19.6%
+Disk Usage : 1%
+
+Services
+Nginx : Not active or systemd unavailable
+
+Top 5 Memory Consuming Processes
+    PID COMMAND         %MEM   RSS
+    339 artifact_tool_r  4.2 258284
+    323 python           2.3 142792
+    288 python           1.2 74576
+    286 python           0.6 39872
+      1 supervisord      0.4 26160

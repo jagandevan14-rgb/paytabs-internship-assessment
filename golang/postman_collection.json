@@ -1,0 +1,62 @@
+{
+  "info": {
+    "name": "Transaction Engine",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://127.0.0.1:8080"
+    }
+  ],
+  "item": [
+    {
+      "name": "Withdraw",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/transaction",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"cardNumber\": \"4123456789012345\", \"pin\": \"1234\", \"type\": \"withdraw\", \"amount\": 200}"
+        }
+      }
+    },
+    {
+      "name": "Top up",
+      "request": {
+        "method": "POST",
+        "url": "{{baseUrl}}/api/transaction",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"cardNumber\": \"4123456789012345\", \"pin\": \"1234\", \"type\": \"topup\", \"amount\": 100}"
+        }
+      }
+    },
+    {
+      "name": "Balance",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/card/balance/4123456789012345"
+      }
+    },
+    {
+      "name": "History",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/api/card/transactions/4123456789012345"
+      }
+    }
+  ]
+}
