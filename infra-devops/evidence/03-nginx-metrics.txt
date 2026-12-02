@@ -1,0 +1,5 @@
+node_systemd_unit_state{name="nginx.service",state="activating",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="active",type="forking"} 1
+node_systemd_unit_state{name="nginx.service",state="deactivating",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="failed",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="inactive",type="forking"} 0

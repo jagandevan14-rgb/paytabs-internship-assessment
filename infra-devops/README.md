@@ -1,6 +1,6 @@
 # Infrastructure & DevOps assessment
 
-Status: implementation files and runbook prepared; VM deployment and evidence collection pending. Use a disposable Ubuntu 24.04 LTS VM with console access, not an existing production host. Suggested 2 CPUs, 4 GB RAM, 25 GB disk. Use NAT plus host-only networking or a trusted bridged network. Take a snapshot first. Commands below are run from this folder on the VM unless noted.
+Status: implementation tested and evidence collected on Ubuntu WSL2; standalone Ubuntu 24.04 VM validation remains pending. Use a disposable Ubuntu 24.04 LTS VM with console access, not an existing production host. Suggested 2 CPUs, 4 GB RAM, 25 GB disk. Use NAT plus host-only networking or a trusted bridged network. Take a snapshot first. Commands below are run from this folder on the VM unless noted.
 
 ## 1. Linux setup and hardening
 
@@ -86,3 +86,78 @@ sudo docker logs nginx-lab
 sudo docker inspect --format '{{.HostConfig.RestartPolicy.Name}}' nginx-lab
 ```
 Image: packaged application and dependencies. Container: running instance of an image. Port mapping: host 8080 forwards to container 80. Loopback binding deliberately differs from the PDF example to avoid exposing a fourth inbound port or Docker bypassing UFW. Logs: container stdout/stderr. Restart policy unless-stopped restarts after failures or daemon restart unless manually stopped. Cleanup: `sudo docker rm -f nginx-lab`.
+
+## Implementation Results
+
+Implementation date: December 2, 2026
+
+### Environment
+
+- Operating system: Ubuntu 26.04.1 LTS
+- Platform: WSL2
+- Hostname: server01
+
+### Completed Implementation
+
+- Linux user and group management
+- Administrator and application user separation
+- Password complexity and expiration policies
+- SSH public key authentication
+- Root SSH login disabled
+- SSH password authentication disabled
+- UFW firewall configuration
+- Custom Nginx website deployment
+- Prometheus monitoring
+- Node Exporter system metrics
+- Grafana monitoring dashboard
+- Prometheus alert rules and testing
+- Controlled Nginx outage and recovery
+- Automated system health check script
+- Docker website deployment
+- Docker restart policy
+- Loopback-only monitoring and Docker ports
+
+### Verification Results
+
+- All seven infrastructure services active
+- Nginx configuration validation successful
+- Website returned HTTP 200 OK
+- Prometheus targets returned up = 1
+- Grafana database health verified
+- NginxDown alert tested successfully
+- ExporterDown alert tested successfully
+- LowDiskSpace alert passed synthetic testing
+- Docker website returned HTTP 200 OK
+- 59 evidence files recorded at final audit
+- No empty evidence files at final audit
+
+### Security Configuration
+
+| Service | Listening Address |
+|---|---|
+| SSH | All interfaces:22 |
+| Nginx | All interfaces:80 |
+| Grafana | 127.0.0.1:3000 |
+| Docker | 127.0.0.1:8080 |
+| Prometheus | 127.0.0.1:9090 |
+| Node Exporter | 127.0.0.1:9100 |
+
+### Documentation
+
+- architecture.md
+- monitoring.md
+- incident-report.md
+- evidence/final-audit.txt
+
+### Limitations
+
+The implementation was tested using Ubuntu
+WSL2 rather than a standalone Ubuntu 24.04 VM.
+
+Independent remote-machine access and
+hostname persistence after WSL restart
+require further verification.
+
+Port 443 is permitted by the firewall,
+but TLS is not deployed.
+

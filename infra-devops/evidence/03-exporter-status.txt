@@ -1,0 +1,22 @@
+● prometheus-node-exporter.service - Prometheus exporter for machine metrics
+     Loaded: loaded (/usr/lib/systemd/system/prometheus-node-exporter.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-01 18:26:51 UTC; 52s ago
+ Invocation: e473fdb18555461580c56445183ab04d
+       Docs: https://github.com/prometheus/node_exporter
+   Main PID: 4462 (prometheus-node)
+      Tasks: 6 (limit: 2133)
+     Memory: 10M (peak: 10.4M)
+        CPU: 2.191s
+     CGroup: /system.slice/prometheus-node-exporter.service
+             └─4462 /usr/bin/prometheus-node-exporter
+
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=time
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=timex
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=udp_queues
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=uname
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=vmstat
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=watchdog
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=xfs
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.333Z level=INFO source=node_exporter.go:141 msg=zfs
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.347Z level=INFO source=tls_config.go:360 msg="Listening on" address=[::]:9100
+Dec 01 18:26:51 DESKTOP-HP3FFE2 prometheus-node-exporter[4462]: time=2026-12-01T18:26:51.347Z level=INFO source=tls_config.go:363 msg="TLS is disabled." http2=false address=[::]:9100

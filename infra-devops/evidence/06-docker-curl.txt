@@ -1,0 +1,11 @@
+HTTP/1.1 200 OK
+Server: nginx/1.30.8
+Date: Wed, 02 Dec 2026 05:34:30 GMT
+Content-Type: text/html
+Content-Length: 384
+Last-Modified: Tue, 01 Dec 2026 16:40:38 GMT
+Connection: keep-alive
+ETag: "6b0ef886-180"
+Accept-Ranges: bytes
+
+<!doctype html><html lang="en"><meta charset="utf-8"><title>PayTabs Infrastructure Lab</title><style>body{font:18px system-ui;background:#eef3f8;color:#18334a;max-width:720px;margin:12vh auto;padding:24px}main{background:white;padding:40px;border-radius:12px}</style><main><h1>PayTabs Infrastructure Lab</h1><p>Nginx web hosting demonstration</p><p>Server: server01</p></main></html>

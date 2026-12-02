@@ -1,0 +1,17 @@
+○ nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: inactive (dead) since Tue 2026-12-01 18:28:17 UTC; 18s ago
+   Duration: 13min 18.045s
+ Invocation: 421be84f1ec048e7848c819141f4f5a7
+       Docs: man:nginx(8)
+    Process: 6234 ExecStop=/sbin/start-stop-daemon --quiet --stop --retry QUIT/5 --pidfile /run/nginx.pid (code=exited, status=0/SUCCESS)
+   Main PID: 3155 (code=exited, status=0/SUCCESS)
+   Mem peak: 11M
+        CPU: 1.035s
+
+Dec 01 18:14:58 DESKTOP-HP3FFE2 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 01 18:14:58 DESKTOP-HP3FFE2 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 01 18:28:16 DESKTOP-HP3FFE2 systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 01 18:28:17 DESKTOP-HP3FFE2 systemd[1]: nginx.service: Deactivated successfully.
+Dec 01 18:28:17 DESKTOP-HP3FFE2 systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 01 18:28:17 DESKTOP-HP3FFE2 systemd[1]: nginx.service: Consumed 1.035s CPU time over 13min 18.552s wall clock time, 11M memory peak.

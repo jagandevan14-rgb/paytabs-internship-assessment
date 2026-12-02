@@ -1,0 +1,59 @@
+{
+    "status": "success",
+    "data": {
+        "groups": [
+            {
+                "name": "infrastructure",
+                "file": "/etc/prometheus/paytabs-alerts.yml",
+                "rules": [
+                    {
+                        "state": "inactive",
+                        "name": "NginxDown",
+                        "query": "node_systemd_unit_state{name=\"nginx.service\",state=\"active\"} == 0",
+                        "duration": 60,
+                        "keepFiringFor": 0,
+                        "labels": {},
+                        "annotations": {},
+                        "alerts": [],
+                        "health": "ok",
+                        "evaluationTime": 0.012389606,
+                        "lastEvaluation": "2026-12-02T04:47:20.944965771Z",
+                        "type": "alerting"
+                    },
+                    {
+                        "state": "inactive",
+                        "name": "ExporterDown",
+                        "query": "up{job=\"node\"} == 0",
+                        "duration": 60,
+                        "keepFiringFor": 0,
+                        "labels": {},
+                        "annotations": {},
+                        "alerts": [],
+                        "health": "ok",
+                        "evaluationTime": 0.000875511,
+                        "lastEvaluation": "2026-12-02T04:47:20.957388317Z",
+                        "type": "alerting"
+                    },
+                    {
+                        "state": "inactive",
+                        "name": "LowDiskSpace",
+                        "query": "node_filesystem_avail_bytes{mountpoint=\"/\"} / node_filesystem_size_bytes{mountpoint=\"/\"} < 0.15",
+                        "duration": 300,
+                        "keepFiringFor": 0,
+                        "labels": {},
+                        "annotations": {},
+                        "alerts": [],
+                        "health": "ok",
+                        "evaluationTime": 0.001053217,
+                        "lastEvaluation": "2026-12-02T04:47:20.958267148Z",
+                        "type": "alerting"
+                    }
+                ],
+                "interval": 15,
+                "limit": 0,
+                "evaluationTime": 0.014754029,
+                "lastEvaluation": "2026-12-02T04:47:20.944605143Z"
+            }
+        ]
+    }
+}

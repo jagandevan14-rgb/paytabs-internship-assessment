@@ -1,0 +1,21 @@
+uid=1001(adminuser) gid=1001(adminuser) groups=1001(adminuser),27(sudo),100(users)
+uid=1002(appuser) gid=1002(appuser) groups=1002(appuser),100(users)
+minlen = 12
+minclass = 3
+maxrepeat = 3
+enforce_for_root
+password	requisite			pam_pwquality.so retry=3
+Last password change					: Dec 02, 2026
+Password expires					: Mar 02, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 1
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 14
+Last password change					: Dec 02, 2026
+Password expires					: Mar 02, 2027
+Password inactive					: never
+Account expires						: never
+Minimum number of days between password change		: 1
+Maximum number of days between password change		: 90
+Number of days of warning before password expires	: 14

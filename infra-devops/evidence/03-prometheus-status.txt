@@ -1,0 +1,23 @@
+● prometheus.service - Monitoring system and time series database
+     Loaded: loaded (/usr/lib/systemd/system/prometheus.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-01 18:27:03 UTC; 32s ago
+ Invocation: 4d1f5f2676944445a05246fbe9d83ae8
+       Docs: https://prometheus.io/docs/introduction/overview/
+             man:prometheus(1)
+   Main PID: 5801 (prometheus)
+      Tasks: 9 (limit: 2133)
+     Memory: 25.4M (peak: 25.4M)
+        CPU: 4.604s
+     CGroup: /system.slice/prometheus.service
+             └─5801 /usr/bin/prometheus
+
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.546Z caller=head.go:713 level=info component=tsdb msg="On-disk memory mappable chunks replay completed" duration=862.512µs
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.546Z caller=head.go:721 level=info component=tsdb msg="Replaying WAL, this may take a while"
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.555Z caller=head.go:793 level=info component=tsdb msg="WAL segment loaded" segment=0 maxSegment=0
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.556Z caller=head.go:830 level=info component=tsdb msg="WAL replay completed" checkpoint_replay_duration=176.327µs wal_replay_duration=9.477844ms wbl_replay_duration=316ns chunk_snapshot_load_duration=0s mmap_chunk_replay_duration=862.512µs total_replay_duration=10.640393ms
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.560Z caller=main.go:1160 level=info fs_type=EXT4_SUPER_MAGIC
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.560Z caller=main.go:1163 level=info msg="TSDB started"
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.561Z caller=main.go:1345 level=info msg="Loading configuration file" filename=/etc/prometheus/prometheus.yml
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.583Z caller=main.go:1384 level=info msg="Completed loading of configuration file" filename=/etc/prometheus/prometheus.yml totalDuration=22.205341ms db_storage=653.042µs remote_storage=77.918µs web_handler=2.017µs query_engine=25.244µs scrape=14.189727ms scrape_sd=1.068684ms notify=1.685291ms notify_sd=138.306µs rules=279.851µs tracing=790.385µs
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.583Z caller=main.go:1124 level=info msg="Server is ready to receive web requests."
+Dec 01 18:27:05 DESKTOP-HP3FFE2 prometheus[5801]: ts=2026-12-01T18:27:05.583Z caller=manager.go:164 level=info component="rule manager" msg="Starting rule manager..."

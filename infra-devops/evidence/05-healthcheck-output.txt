@@ -1,0 +1,18 @@
+Server Health Report
+----------------------
+Hostname : DESKTOP-HP3FFE2
+Uptime : up 33 minutes
+CPU Usage : 3.1%
+Memory Usage : 26.0%
+Disk Usage : 1%
+
+Services
+Nginx : Running
+
+Top 5 Memory Consuming Processes
+    PID COMMAND         %MEM   RSS
+   5801 prometheus       4.9 90252
+    288 unattended-upgr  1.7 32852
+    220 networkd-dispat  1.6 29776
+   4462 prometheus-node  1.3 24864
+   5900 packagekitd      1.2 22192

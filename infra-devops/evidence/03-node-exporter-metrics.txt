@@ -1,0 +1,2365 @@
+# HELP apt_autoremove_pending Apt packages pending autoremoval.
+# TYPE apt_autoremove_pending gauge
+apt_autoremove_pending 0
+# HELP apt_package_cache_timestamp_seconds Apt update last run time.
+# TYPE apt_package_cache_timestamp_seconds gauge
+apt_package_cache_timestamp_seconds 1.7961482727407103e+09
+# HELP apt_upgrades_pending Apt packages pending updates by origin
+# TYPE apt_upgrades_pending gauge
+apt_upgrades_pending{arch="all",origin="Ubuntu:resolute/resolute-security"} 1
+apt_upgrades_pending{arch="all",origin="Ubuntu:resolute/resolute-security,Ubuntu:resolute/resolute-updates"} 19
+apt_upgrades_pending{arch="all",origin="Ubuntu:resolute/resolute-updates"} 9
+apt_upgrades_pending{arch="amd64",origin="Ubuntu:resolute/resolute-security"} 1
+apt_upgrades_pending{arch="amd64",origin="Ubuntu:resolute/resolute-security,Ubuntu:resolute/resolute-updates"} 101
+apt_upgrades_pending{arch="amd64",origin="Ubuntu:resolute/resolute-updates"} 33
+# HELP go_gc_duration_seconds A summary of the wall-time pause (stop-the-world) duration in garbage collection cycles.
+# TYPE go_gc_duration_seconds summary
+go_gc_duration_seconds{quantile="0"} 3.5963e-05
+go_gc_duration_seconds{quantile="0.25"} 8.3607e-05
+go_gc_duration_seconds{quantile="0.5"} 0.000234509
+go_gc_duration_seconds{quantile="0.75"} 0.006069827
+go_gc_duration_seconds{quantile="1"} 0.082894151
+go_gc_duration_seconds_sum 1.050815398
+go_gc_duration_seconds_count 255
+# HELP go_gc_gogc_percent Heap size target percentage configured by the user, otherwise 100. This value is set by the GOGC environment variable, and the runtime/debug.SetGCPercent function. Sourced from /gc/gogc:percent.
+# TYPE go_gc_gogc_percent gauge
+go_gc_gogc_percent 100
+# HELP go_gc_gomemlimit_bytes Go runtime memory limit configured by the user, otherwise math.MaxInt64. This value is set by the GOMEMLIMIT environment variable, and the runtime/debug.SetMemoryLimit function. Sourced from /gc/gomemlimit:bytes.
+# TYPE go_gc_gomemlimit_bytes gauge
+go_gc_gomemlimit_bytes 9.223372036854776e+18
+# HELP go_goroutines Number of goroutines that currently exist.
+# TYPE go_goroutines gauge
+go_goroutines 8
+# HELP go_info Information about the Go environment.
+# TYPE go_info gauge
+go_info{version="go1.25.0"} 1
+# HELP go_memstats_alloc_bytes Number of bytes allocated in heap and currently in use. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_alloc_bytes gauge
+go_memstats_alloc_bytes 2.571808e+06
+# HELP go_memstats_alloc_bytes_total Total number of bytes allocated in heap until now, even if released already. Equals to /gc/heap/allocs:bytes.
+# TYPE go_memstats_alloc_bytes_total counter
+go_memstats_alloc_bytes_total 4.71359456e+08
+# HELP go_memstats_buck_hash_sys_bytes Number of bytes used by the profiling bucket hash table. Equals to /memory/classes/profiling/buckets:bytes.
+# TYPE go_memstats_buck_hash_sys_bytes gauge
+go_memstats_buck_hash_sys_bytes 1.539763e+06
+# HELP go_memstats_frees_total Total number of heap objects frees. Equals to /gc/heap/frees:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_frees_total counter
+go_memstats_frees_total 9.777771e+06
+# HELP go_memstats_gc_sys_bytes Number of bytes used for garbage collection system metadata. Equals to /memory/classes/metadata/other:bytes.
+# TYPE go_memstats_gc_sys_bytes gauge
+go_memstats_gc_sys_bytes 3.2612e+06
+# HELP go_memstats_heap_alloc_bytes Number of heap bytes allocated and currently in use, same as go_memstats_alloc_bytes. Equals to /memory/classes/heap/objects:bytes.
+# TYPE go_memstats_heap_alloc_bytes gauge
+go_memstats_heap_alloc_bytes 2.571808e+06
+# HELP go_memstats_heap_idle_bytes Number of heap bytes waiting to be used. Equals to /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_idle_bytes gauge
+go_memstats_heap_idle_bytes 3.03104e+06
+# HELP go_memstats_heap_inuse_bytes Number of heap bytes that are in use. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes
+# TYPE go_memstats_heap_inuse_bytes gauge
+go_memstats_heap_inuse_bytes 4.800512e+06
+# HELP go_memstats_heap_objects Number of currently allocated objects. Equals to /gc/heap/objects:objects.
+# TYPE go_memstats_heap_objects gauge
+go_memstats_heap_objects 27051
+# HELP go_memstats_heap_released_bytes Number of heap bytes released to OS. Equals to /memory/classes/heap/released:bytes.
+# TYPE go_memstats_heap_released_bytes gauge
+go_memstats_heap_released_bytes 2.940928e+06
+# HELP go_memstats_heap_sys_bytes Number of heap bytes obtained from system. Equals to /memory/classes/heap/objects:bytes + /memory/classes/heap/unused:bytes + /memory/classes/heap/released:bytes + /memory/classes/heap/free:bytes.
+# TYPE go_memstats_heap_sys_bytes gauge
+go_memstats_heap_sys_bytes 7.831552e+06
+# HELP go_memstats_last_gc_time_seconds Number of seconds since 1970 of last garbage collection.
+# TYPE go_memstats_last_gc_time_seconds gauge
+go_memstats_last_gc_time_seconds 1.7961505605155609e+09
+# HELP go_memstats_mallocs_total Total number of heap objects allocated, both live and gc-ed. Semantically a counter version for go_memstats_heap_objects gauge. Equals to /gc/heap/allocs:objects + /gc/heap/tiny/allocs:objects.
+# TYPE go_memstats_mallocs_total counter
+go_memstats_mallocs_total 9.804822e+06
+# HELP go_memstats_mcache_inuse_bytes Number of bytes in use by mcache structures. Equals to /memory/classes/metadata/mcache/inuse:bytes.
+# TYPE go_memstats_mcache_inuse_bytes gauge
+go_memstats_mcache_inuse_bytes 1208
+# HELP go_memstats_mcache_sys_bytes Number of bytes used for mcache structures obtained from system. Equals to /memory/classes/metadata/mcache/inuse:bytes + /memory/classes/metadata/mcache/free:bytes.
+# TYPE go_memstats_mcache_sys_bytes gauge
+go_memstats_mcache_sys_bytes 15704
+# HELP go_memstats_mspan_inuse_bytes Number of bytes in use by mspan structures. Equals to /memory/classes/metadata/mspan/inuse:bytes.
+# TYPE go_memstats_mspan_inuse_bytes gauge
+go_memstats_mspan_inuse_bytes 87040
+# HELP go_memstats_mspan_sys_bytes Number of bytes used for mspan structures obtained from system. Equals to /memory/classes/metadata/mspan/inuse:bytes + /memory/classes/metadata/mspan/free:bytes.
+# TYPE go_memstats_mspan_sys_bytes gauge
+go_memstats_mspan_sys_bytes 97920
+# HELP go_memstats_next_gc_bytes Number of heap bytes when next garbage collection will take place. Equals to /gc/heap/goal:bytes.
+# TYPE go_memstats_next_gc_bytes gauge
+go_memstats_next_gc_bytes 4.194304e+06
+# HELP go_memstats_other_sys_bytes Number of bytes used for other system allocations. Equals to /memory/classes/other:bytes.
+# TYPE go_memstats_other_sys_bytes gauge
+go_memstats_other_sys_bytes 940909
+# HELP go_memstats_stack_inuse_bytes Number of bytes obtained from system for stack allocator in non-CGO environments. Equals to /memory/classes/heap/stacks:bytes.
+# TYPE go_memstats_stack_inuse_bytes gauge
+go_memstats_stack_inuse_bytes 557056
+# HELP go_memstats_stack_sys_bytes Number of bytes obtained from system for stack allocator. Equals to /memory/classes/heap/stacks:bytes + /memory/classes/os-stacks:bytes.
+# TYPE go_memstats_stack_sys_bytes gauge
+go_memstats_stack_sys_bytes 557056
+# HELP go_memstats_sys_bytes Number of bytes obtained from system. Equals to /memory/classes/total:byte.
+# TYPE go_memstats_sys_bytes gauge
+go_memstats_sys_bytes 1.4244104e+07
+# HELP go_sched_gomaxprocs_threads The current runtime.GOMAXPROCS setting, or the number of operating system threads that can execute user-level Go code simultaneously. Sourced from /sched/gomaxprocs:threads.
+# TYPE go_sched_gomaxprocs_threads gauge
+go_sched_gomaxprocs_threads 1
+# HELP go_threads Number of OS threads created.
+# TYPE go_threads gauge
+go_threads 8
+# HELP node_arp_entries ARP entries by device
+# TYPE node_arp_entries gauge
+node_arp_entries{device="docker0"} 1
+node_arp_entries{device="eth0"} 1
+# HELP node_boot_time_seconds Node boot time, in unixtime.
+# TYPE node_boot_time_seconds gauge
+node_boot_time_seconds 1.79614794e+09
+# HELP node_context_switches_total Total number of context switches.
+# TYPE node_context_switches_total counter
+node_context_switches_total 1.291208e+06
+# HELP node_cooling_device_cur_state Current throttle state of the cooling device
+# TYPE node_cooling_device_cur_state gauge
+node_cooling_device_cur_state{name="0",type="Processor"} 0
+node_cooling_device_cur_state{name="1",type="Processor"} 0
+node_cooling_device_cur_state{name="2",type="Processor"} 0
+node_cooling_device_cur_state{name="3",type="Processor"} 0
+# HELP node_cooling_device_max_state Maximum throttle state of the cooling device
+# TYPE node_cooling_device_max_state gauge
+node_cooling_device_max_state{name="0",type="Processor"} 0
+node_cooling_device_max_state{name="1",type="Processor"} 0
+node_cooling_device_max_state{name="2",type="Processor"} 0
+node_cooling_device_max_state{name="3",type="Processor"} 0
+# HELP node_cpu_guest_seconds_total Seconds the CPUs spent in guests (VMs) for each mode.
+# TYPE node_cpu_guest_seconds_total counter
+node_cpu_guest_seconds_total{cpu="0",mode="nice"} 0
+node_cpu_guest_seconds_total{cpu="0",mode="user"} 0
+node_cpu_guest_seconds_total{cpu="1",mode="nice"} 0
+node_cpu_guest_seconds_total{cpu="1",mode="user"} 0
+node_cpu_guest_seconds_total{cpu="2",mode="nice"} 0
+node_cpu_guest_seconds_total{cpu="2",mode="user"} 0
+node_cpu_guest_seconds_total{cpu="3",mode="nice"} 0
+node_cpu_guest_seconds_total{cpu="3",mode="user"} 0
+# HELP node_cpu_seconds_total Seconds the CPUs spent in each mode.
+# TYPE node_cpu_seconds_total counter
+node_cpu_seconds_total{cpu="0",mode="idle"} 2327.11
+node_cpu_seconds_total{cpu="0",mode="iowait"} 11.13
+node_cpu_seconds_total{cpu="0",mode="irq"} 0
+node_cpu_seconds_total{cpu="0",mode="nice"} 0
+node_cpu_seconds_total{cpu="0",mode="softirq"} 23.22
+node_cpu_seconds_total{cpu="0",mode="steal"} 0
+node_cpu_seconds_total{cpu="0",mode="system"} 82.28
+node_cpu_seconds_total{cpu="0",mode="user"} 50.5
+node_cpu_seconds_total{cpu="1",mode="idle"} 2328.86
+node_cpu_seconds_total{cpu="1",mode="iowait"} 13.95
+node_cpu_seconds_total{cpu="1",mode="irq"} 0
+node_cpu_seconds_total{cpu="1",mode="nice"} 0
+node_cpu_seconds_total{cpu="1",mode="softirq"} 8.19
+node_cpu_seconds_total{cpu="1",mode="steal"} 0
+node_cpu_seconds_total{cpu="1",mode="system"} 90.18
+node_cpu_seconds_total{cpu="1",mode="user"} 60.84
+node_cpu_seconds_total{cpu="2",mode="idle"} 2293.33
+node_cpu_seconds_total{cpu="2",mode="iowait"} 14.18
+node_cpu_seconds_total{cpu="2",mode="irq"} 0
+node_cpu_seconds_total{cpu="2",mode="nice"} 0
+node_cpu_seconds_total{cpu="2",mode="softirq"} 6.5
+node_cpu_seconds_total{cpu="2",mode="steal"} 0
+node_cpu_seconds_total{cpu="2",mode="system"} 103.67
+node_cpu_seconds_total{cpu="2",mode="user"} 69.45
+node_cpu_seconds_total{cpu="3",mode="idle"} 2315.1
+node_cpu_seconds_total{cpu="3",mode="iowait"} 9.98
+node_cpu_seconds_total{cpu="3",mode="irq"} 0
+node_cpu_seconds_total{cpu="3",mode="nice"} 0
+node_cpu_seconds_total{cpu="3",mode="softirq"} 5.25
+node_cpu_seconds_total{cpu="3",mode="steal"} 0
+node_cpu_seconds_total{cpu="3",mode="system"} 97.55
+node_cpu_seconds_total{cpu="3",mode="user"} 64.12
+# HELP node_disk_discard_time_seconds_total This is the total number of seconds spent by all discards.
+# TYPE node_disk_discard_time_seconds_total counter
+node_disk_discard_time_seconds_total{device="sda"} 0
+node_disk_discard_time_seconds_total{device="sdb"} 0
+node_disk_discard_time_seconds_total{device="sdc"} 0
+node_disk_discard_time_seconds_total{device="sdd"} 0.842
+# HELP node_disk_discarded_sectors_total The total number of sectors discarded successfully.
+# TYPE node_disk_discarded_sectors_total counter
+node_disk_discarded_sectors_total{device="sda"} 0
+node_disk_discarded_sectors_total{device="sdb"} 0
+node_disk_discarded_sectors_total{device="sdc"} 0
+node_disk_discarded_sectors_total{device="sdd"} 2.149340784e+09
+# HELP node_disk_discards_completed_total The total number of discards completed successfully.
+# TYPE node_disk_discards_completed_total counter
+node_disk_discards_completed_total{device="sda"} 0
+node_disk_discards_completed_total{device="sdb"} 0
+node_disk_discards_completed_total{device="sdc"} 0
+node_disk_discards_completed_total{device="sdd"} 1414
+# HELP node_disk_discards_merged_total The total number of discards merged.
+# TYPE node_disk_discards_merged_total counter
+node_disk_discards_merged_total{device="sda"} 0
+node_disk_discards_merged_total{device="sdb"} 0
+node_disk_discards_merged_total{device="sdc"} 0
+node_disk_discards_merged_total{device="sdd"} 45
+# HELP node_disk_filesystem_info Info about disk filesystem.
+# TYPE node_disk_filesystem_info gauge
+node_disk_filesystem_info{device="sda",type="ext4",usage="filesystem",uuid="",version="1.0"} 1
+node_disk_filesystem_info{device="sdb",type="ext4",usage="filesystem",uuid="",version="1.0"} 1
+node_disk_filesystem_info{device="sdc",type="swap",usage="other",uuid="8d4b2957-2732-4c1b-a1e7-bdf7c322a0f3",version="1"} 1
+node_disk_filesystem_info{device="sdd",type="ext4",usage="filesystem",uuid="91fbe617-e853-4fe0-8dc8-b5a0201624c7",version="1.0"} 1
+# HELP node_disk_flush_requests_time_seconds_total This is the total number of seconds spent by all flush requests.
+# TYPE node_disk_flush_requests_time_seconds_total counter
+node_disk_flush_requests_time_seconds_total{device="sda"} 0
+node_disk_flush_requests_time_seconds_total{device="sdb"} 0
+node_disk_flush_requests_time_seconds_total{device="sdc"} 0.004
+node_disk_flush_requests_time_seconds_total{device="sdd"} 21.426000000000002
+# HELP node_disk_flush_requests_total The total number of flush requests completed successfully
+# TYPE node_disk_flush_requests_total counter
+node_disk_flush_requests_total{device="sda"} 0
+node_disk_flush_requests_total{device="sdb"} 0
+node_disk_flush_requests_total{device="sdc"} 1
+node_disk_flush_requests_total{device="sdd"} 9454
+# HELP node_disk_info Info of /sys/block/<block_device>.
+# TYPE node_disk_info gauge
+node_disk_info{device="sda",major="8",minor="0",model="Virtual_Disk",path="acpi-MSFT1000:00-scsi-0:0:0:0",revision="1.0",rotational="0",serial="60022480868249a0407bd58c47bd59e3",wwn="0x60022480868249a0"} 1
+node_disk_info{device="sdb",major="8",minor="16",model="Virtual_Disk",path="acpi-MSFT1000:00-scsi-0:0:0:1",revision="1.0",rotational="0",serial="6002248079c3267ebefc2a591f5510fa",wwn="0x6002248079c3267e"} 1
+node_disk_info{device="sdc",major="8",minor="32",model="Virtual_Disk",path="acpi-MSFT1000:00-scsi-0:0:0:2",revision="1.0",rotational="0",serial="60022480b2eca60dddec6f70c5e4b5cb",wwn="0x60022480b2eca60d"} 1
+node_disk_info{device="sdd",major="8",minor="48",model="Virtual_Disk",path="acpi-MSFT1000:00-scsi-0:0:0:3",revision="1.0",rotational="0",serial="6002248083e1808b0bb9e26f3fd016ae",wwn="0x6002248083e1808b"} 1
+# HELP node_disk_io_now The number of I/Os currently in progress.
+# TYPE node_disk_io_now gauge
+node_disk_io_now{device="sda"} 0
+node_disk_io_now{device="sdb"} 0
+node_disk_io_now{device="sdc"} 0
+node_disk_io_now{device="sdd"} 0
+# HELP node_disk_io_time_seconds_total Total seconds spent doing I/Os.
+# TYPE node_disk_io_time_seconds_total counter
+node_disk_io_time_seconds_total{device="sda"} 1.296
+node_disk_io_time_seconds_total{device="sdb"} 0.512
+node_disk_io_time_seconds_total{device="sdc"} 0.036000000000000004
+node_disk_io_time_seconds_total{device="sdd"} 99.32000000000001
+# HELP node_disk_io_time_weighted_seconds_total The weighted # of seconds spent doing I/Os.
+# TYPE node_disk_io_time_weighted_seconds_total counter
+node_disk_io_time_weighted_seconds_total{device="sda"} 1.678
+node_disk_io_time_weighted_seconds_total{device="sdb"} 0.521
+node_disk_io_time_weighted_seconds_total{device="sdc"} 0.05
+node_disk_io_time_weighted_seconds_total{device="sdd"} 918.633
+# HELP node_disk_read_bytes_total The total number of bytes read successfully.
+# TYPE node_disk_read_bytes_total counter
+node_disk_read_bytes_total{device="sda"} 1.65454848e+08
+node_disk_read_bytes_total{device="sdb"} 7.595008e+06
+node_disk_read_bytes_total{device="sdc"} 2.015232e+06
+node_disk_read_bytes_total{device="sdd"} 7.97976576e+08
+# HELP node_disk_read_time_seconds_total The total number of seconds spent by all reads.
+# TYPE node_disk_read_time_seconds_total counter
+node_disk_read_time_seconds_total{device="sda"} 1.678
+node_disk_read_time_seconds_total{device="sdb"} 0.521
+node_disk_read_time_seconds_total{device="sdc"} 0.039
+node_disk_read_time_seconds_total{device="sdd"} 26.473
+# HELP node_disk_reads_completed_total The total number of reads completed successfully.
+# TYPE node_disk_reads_completed_total counter
+node_disk_reads_completed_total{device="sda"} 787
+node_disk_reads_completed_total{device="sdb"} 171
+node_disk_reads_completed_total{device="sdc"} 94
+node_disk_reads_completed_total{device="sdd"} 14022
+# HELP node_disk_reads_merged_total The total number of reads merged.
+# TYPE node_disk_reads_merged_total counter
+node_disk_reads_merged_total{device="sda"} 654
+node_disk_reads_merged_total{device="sdb"} 149
+node_disk_reads_merged_total{device="sdc"} 0
+node_disk_reads_merged_total{device="sdd"} 3859
+# HELP node_disk_write_time_seconds_total This is the total number of seconds spent by all writes.
+# TYPE node_disk_write_time_seconds_total counter
+node_disk_write_time_seconds_total{device="sda"} 0
+node_disk_write_time_seconds_total{device="sdb"} 0
+node_disk_write_time_seconds_total{device="sdc"} 0.006
+node_disk_write_time_seconds_total{device="sdd"} 869.89
+# HELP node_disk_writes_completed_total The total number of writes completed successfully.
+# TYPE node_disk_writes_completed_total counter
+node_disk_writes_completed_total{device="sda"} 0
+node_disk_writes_completed_total{device="sdb"} 0
+node_disk_writes_completed_total{device="sdc"} 2
+node_disk_writes_completed_total{device="sdd"} 32176
+# HELP node_disk_writes_merged_total The number of writes merged.
+# TYPE node_disk_writes_merged_total counter
+node_disk_writes_merged_total{device="sda"} 0
+node_disk_writes_merged_total{device="sdb"} 0
+node_disk_writes_merged_total{device="sdc"} 0
+node_disk_writes_merged_total{device="sdd"} 90653
+# HELP node_disk_written_bytes_total The total number of bytes written successfully.
+# TYPE node_disk_written_bytes_total counter
+node_disk_written_bytes_total{device="sda"} 0
+node_disk_written_bytes_total{device="sdb"} 0
+node_disk_written_bytes_total{device="sdc"} 4096
+node_disk_written_bytes_total{device="sdd"} 1.6566480896e+10
+# HELP node_entropy_available_bits Bits of available entropy.
+# TYPE node_entropy_available_bits gauge
+node_entropy_available_bits 256
+# HELP node_entropy_pool_size_bits Bits of entropy pool.
+# TYPE node_entropy_pool_size_bits gauge
+node_entropy_pool_size_bits 256
+# HELP node_exporter_build_info A metric with a constant '1' value labeled by version, revision, branch, goversion from which node_exporter was built, and the goos and goarch for the build.
+# TYPE node_exporter_build_info gauge
+node_exporter_build_info{branch="debian/sid",goarch="amd64",goos="linux",goversion="go1.25.0",revision="1.10.2-1",tags="unknown",version="1.10.2"} 1
+# HELP node_filefd_allocated File descriptor statistics: allocated.
+# TYPE node_filefd_allocated gauge
+node_filefd_allocated 1192
+# HELP node_filefd_maximum File descriptor statistics: maximum.
+# TYPE node_filefd_maximum gauge
+node_filefd_maximum 9.223372036854776e+18
+# HELP node_filesystem_avail_bytes Filesystem space available to non-root users in bytes.
+# TYPE node_filesystem_avail_bytes gauge
+node_filesystem_avail_bytes{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 0
+node_filesystem_avail_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 1.02381152256e+12
+node_filesystem_avail_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 1.02381152256e+12
+node_filesystem_avail_bytes{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 6.36601344e+10
+node_filesystem_avail_bytes{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 9.3714432e+08
+node_filesystem_avail_bytes{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 9.28452608e+08
+node_filesystem_avail_bytes{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 9.37189376e+08
+# HELP node_filesystem_device_error Whether an error occurred while getting statistics for the given device.
+# TYPE node_filesystem_device_error gauge
+node_filesystem_device_error{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 0
+node_filesystem_device_error{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 0
+node_filesystem_device_error{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 0
+node_filesystem_device_error{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 0
+node_filesystem_device_error{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 0
+node_filesystem_device_error{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 0
+node_filesystem_device_error{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 0
+# HELP node_filesystem_files Filesystem total file nodes.
+# TYPE node_filesystem_files gauge
+node_filesystem_files{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 2256
+node_filesystem_files{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 6.7108864e+07
+node_filesystem_files{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 6.7108864e+07
+node_filesystem_files{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 999
+node_filesystem_files{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 228806
+node_filesystem_files{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 227526
+node_filesystem_files{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 1.048576e+06
+# HELP node_filesystem_files_free Filesystem total free file nodes.
+# TYPE node_filesystem_files_free gauge
+node_filesystem_files_free{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 9
+node_filesystem_files_free{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 6.7055811e+07
+node_filesystem_files_free{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 6.7055811e+07
+node_filesystem_files_free{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 1e+06
+node_filesystem_files_free{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 228783
+node_filesystem_files_free{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 227514
+node_filesystem_files_free{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 1.048562e+06
+# HELP node_filesystem_free_bytes Filesystem free space in bytes.
+# TYPE node_filesystem_free_bytes gauge
+node_filesystem_free_bytes{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 0
+node_filesystem_free_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 1.078803877888e+12
+node_filesystem_free_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 1.078803877888e+12
+node_filesystem_free_bytes{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 6.36601344e+10
+node_filesystem_free_bytes{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 9.3714432e+08
+node_filesystem_free_bytes{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 9.28452608e+08
+node_filesystem_free_bytes{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 9.37189376e+08
+# HELP node_filesystem_mount_info Filesystem mount information.
+# TYPE node_filesystem_mount_info gauge
+node_filesystem_mount_info{device="/dev/sdb",major="8",minor="16",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 1
+node_filesystem_mount_info{device="/dev/sdd",major="8",minor="48",mountpoint="/"} 1
+node_filesystem_mount_info{device="/dev/sdd",major="8",minor="48",mountpoint="/var/lib/docker"} 1
+node_filesystem_mount_info{device="drivers",major="0",minor="36",mountpoint="/usr/lib/wsl/drivers"} 1
+node_filesystem_mount_info{device="none",major="0",minor="40",mountpoint="/tmp/.X11-unix"} 1
+node_filesystem_mount_info{device="rootfs",major="0",minor="2",mountpoint="/init"} 1
+node_filesystem_mount_info{device="tmpfs",major="0",minor="75",mountpoint="/tmp"} 1
+# HELP node_filesystem_purgeable_bytes Filesystem space available including purgeable space (MacOS specific).
+# TYPE node_filesystem_purgeable_bytes gauge
+node_filesystem_purgeable_bytes{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 0
+node_filesystem_purgeable_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 0
+node_filesystem_purgeable_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 0
+node_filesystem_purgeable_bytes{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 0
+node_filesystem_purgeable_bytes{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 0
+node_filesystem_purgeable_bytes{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 0
+node_filesystem_purgeable_bytes{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 0
+# HELP node_filesystem_readonly Filesystem read-only status.
+# TYPE node_filesystem_readonly gauge
+node_filesystem_readonly{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 1
+node_filesystem_readonly{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 0
+node_filesystem_readonly{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 0
+node_filesystem_readonly{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 0
+node_filesystem_readonly{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 0
+node_filesystem_readonly{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 1
+node_filesystem_readonly{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 0
+# HELP node_filesystem_size_bytes Filesystem size in bytes.
+# TYPE node_filesystem_size_bytes gauge
+node_filesystem_size_bytes{device="/dev/sdb",device_error="",fstype="ext4",mountpoint="/usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2"} 1.01527552e+08
+node_filesystem_size_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/"} 1.081101176832e+12
+node_filesystem_size_bytes{device="/dev/sdd",device_error="",fstype="ext4",mountpoint="/var/lib/docker"} 1.081101176832e+12
+node_filesystem_size_bytes{device="drivers",device_error="",fstype="9p",mountpoint="/usr/lib/wsl/drivers"} 2.4874356736e+11
+node_filesystem_size_bytes{device="none",device_error="",fstype="tmpfs",mountpoint="/tmp/.X11-unix"} 9.37189376e+08
+node_filesystem_size_bytes{device="rootfs",device_error="",fstype="rootfs",mountpoint="/init"} 9.31946496e+08
+node_filesystem_size_bytes{device="tmpfs",device_error="",fstype="tmpfs",mountpoint="/tmp"} 9.37193472e+08
+# HELP node_forks_total Total number of forks.
+# TYPE node_forks_total counter
+node_forks_total 8657
+# HELP node_hwmon_chip_names Annotation metric for human-readable chip names
+# TYPE node_hwmon_chip_names gauge
+node_hwmon_chip_names{chip="power_supply_ac1",chip_name="ac1"} 1
+node_hwmon_chip_names{chip="power_supply_bat1",chip_name="bat1"} 1
+# HELP node_hwmon_in_volts Hardware monitor for voltage (input)
+# TYPE node_hwmon_in_volts gauge
+node_hwmon_in_volts{chip="power_supply_bat1",sensor="in0"} 5
+# HELP node_hwmon_power_watt Hardware monitor for power usage in watts (input)
+# TYPE node_hwmon_power_watt gauge
+node_hwmon_power_watt{chip="power_supply_bat1",sensor="power1"} 0
+# HELP node_intr_total Total number of interrupts serviced.
+# TYPE node_intr_total counter
+node_intr_total 1.161781e+06
+# HELP node_load1 1m load average.
+# TYPE node_load1 gauge
+node_load1 0.7
+# HELP node_load15 15m load average.
+# TYPE node_load15 gauge
+node_load15 0.41
+# HELP node_load5 5m load average.
+# TYPE node_load5 gauge
+node_load5 0.42
+# HELP node_memory_Active_anon_bytes Memory information field Active_anon_bytes.
+# TYPE node_memory_Active_anon_bytes gauge
+node_memory_Active_anon_bytes 3.710976e+06
+# HELP node_memory_Active_bytes Memory information field Active_bytes.
+# TYPE node_memory_Active_bytes gauge
+node_memory_Active_bytes 3.3630208e+08
+# HELP node_memory_Active_file_bytes Memory information field Active_file_bytes.
+# TYPE node_memory_Active_file_bytes gauge
+node_memory_Active_file_bytes 3.32591104e+08
+# HELP node_memory_AnonHugePages_bytes Memory information field AnonHugePages_bytes.
+# TYPE node_memory_AnonHugePages_bytes gauge
+node_memory_AnonHugePages_bytes 0
+# HELP node_memory_AnonPages_bytes Memory information field AnonPages_bytes.
+# TYPE node_memory_AnonPages_bytes gauge
+node_memory_AnonPages_bytes 2.14212608e+08
+# HELP node_memory_Bounce_bytes Memory information field Bounce_bytes.
+# TYPE node_memory_Bounce_bytes gauge
+node_memory_Bounce_bytes 0
+# HELP node_memory_Buffers_bytes Memory information field Buffers_bytes.
+# TYPE node_memory_Buffers_bytes gauge
+node_memory_Buffers_bytes 3.3497088e+07
+# HELP node_memory_Cached_bytes Memory information field Cached_bytes.
+# TYPE node_memory_Cached_bytes gauge
+node_memory_Cached_bytes 1.035067392e+09
+# HELP node_memory_CommitLimit_bytes Memory information field CommitLimit_bytes.
+# TYPE node_memory_CommitLimit_bytes gauge
+node_memory_CommitLimit_bytes 2.0109312e+09
+# HELP node_memory_Committed_AS_bytes Memory information field Committed_AS_bytes.
+# TYPE node_memory_Committed_AS_bytes gauge
+node_memory_Committed_AS_bytes 1.5072256e+09
+# HELP node_memory_DirectMap1G_bytes Memory information field DirectMap1G_bytes.
+# TYPE node_memory_DirectMap1G_bytes gauge
+node_memory_DirectMap1G_bytes 8.589934592e+09
+# HELP node_memory_DirectMap2M_bytes Memory information field DirectMap2M_bytes.
+# TYPE node_memory_DirectMap2M_bytes gauge
+node_memory_DirectMap2M_bytes 1.91889408e+09
+# HELP node_memory_DirectMap4k_bytes Memory information field DirectMap4k_bytes.
+# TYPE node_memory_DirectMap4k_bytes gauge
+node_memory_DirectMap4k_bytes 1.03809024e+08
+# HELP node_memory_Dirty_bytes Memory information field Dirty_bytes.
+# TYPE node_memory_Dirty_bytes gauge
+node_memory_Dirty_bytes 90112
+# HELP node_memory_HardwareCorrupted_bytes Memory information field HardwareCorrupted_bytes.
+# TYPE node_memory_HardwareCorrupted_bytes gauge
+node_memory_HardwareCorrupted_bytes 0
+# HELP node_memory_HugePages_Free Memory information field HugePages_Free.
+# TYPE node_memory_HugePages_Free gauge
+node_memory_HugePages_Free 0
+# HELP node_memory_HugePages_Rsvd Memory information field HugePages_Rsvd.
+# TYPE node_memory_HugePages_Rsvd gauge
+node_memory_HugePages_Rsvd 0
+# HELP node_memory_HugePages_Surp Memory information field HugePages_Surp.
+# TYPE node_memory_HugePages_Surp gauge
+node_memory_HugePages_Surp 0
+# HELP node_memory_HugePages_Total Memory information field HugePages_Total.
+# TYPE node_memory_HugePages_Total gauge
+node_memory_HugePages_Total 0
+# HELP node_memory_Hugepagesize_bytes Memory information field Hugepagesize_bytes.
+# TYPE node_memory_Hugepagesize_bytes gauge
+node_memory_Hugepagesize_bytes 2.097152e+06
+# HELP node_memory_Inactive_anon_bytes Memory information field Inactive_anon_bytes.
+# TYPE node_memory_Inactive_anon_bytes gauge
+node_memory_Inactive_anon_bytes 2.14720512e+08
+# HELP node_memory_Inactive_bytes Memory information field Inactive_bytes.
+# TYPE node_memory_Inactive_bytes gauge
+node_memory_Inactive_bytes 9.46315264e+08
+# HELP node_memory_Inactive_file_bytes Memory information field Inactive_file_bytes.
+# TYPE node_memory_Inactive_file_bytes gauge
+node_memory_Inactive_file_bytes 7.31594752e+08
+# HELP node_memory_KernelStack_bytes Memory information field KernelStack_bytes.
+# TYPE node_memory_KernelStack_bytes gauge
+node_memory_KernelStack_bytes 4.243456e+06
+# HELP node_memory_Mapped_bytes Memory information field Mapped_bytes.
+# TYPE node_memory_Mapped_bytes gauge
+node_memory_Mapped_bytes 2.85401088e+08
+# HELP node_memory_MemAvailable_bytes Memory information field MemAvailable_bytes.
+# TYPE node_memory_MemAvailable_bytes gauge
+node_memory_MemAvailable_bytes 1.305071616e+09
+# HELP node_memory_MemFree_bytes Memory information field MemFree_bytes.
+# TYPE node_memory_MemFree_bytes gauge
+node_memory_MemFree_bytes 2.80092672e+08
+# HELP node_memory_MemTotal_bytes Memory information field MemTotal_bytes.
+# TYPE node_memory_MemTotal_bytes gauge
+node_memory_MemTotal_bytes 1.874382848e+09
+# HELP node_memory_Mlocked_bytes Memory information field Mlocked_bytes.
+# TYPE node_memory_Mlocked_bytes gauge
+node_memory_Mlocked_bytes 0
+# HELP node_memory_NFS_Unstable_bytes Memory information field NFS_Unstable_bytes.
+# TYPE node_memory_NFS_Unstable_bytes gauge
+node_memory_NFS_Unstable_bytes 0
+# HELP node_memory_PageTables_bytes Memory information field PageTables_bytes.
+# TYPE node_memory_PageTables_bytes gauge
+node_memory_PageTables_bytes 7.245824e+06
+# HELP node_memory_Percpu_bytes Memory information field Percpu_bytes.
+# TYPE node_memory_Percpu_bytes gauge
+node_memory_Percpu_bytes 1.933312e+06
+# HELP node_memory_SReclaimable_bytes Memory information field SReclaimable_bytes.
+# TYPE node_memory_SReclaimable_bytes gauge
+node_memory_SReclaimable_bytes 4.8726016e+07
+# HELP node_memory_SUnreclaim_bytes Memory information field SUnreclaim_bytes.
+# TYPE node_memory_SUnreclaim_bytes gauge
+node_memory_SUnreclaim_bytes 4.429824e+07
+# HELP node_memory_ShmemHugePages_bytes Memory information field ShmemHugePages_bytes.
+# TYPE node_memory_ShmemHugePages_bytes gauge
+node_memory_ShmemHugePages_bytes 0
+# HELP node_memory_ShmemPmdMapped_bytes Memory information field ShmemPmdMapped_bytes.
+# TYPE node_memory_ShmemPmdMapped_bytes gauge
+node_memory_ShmemPmdMapped_bytes 0
+# HELP node_memory_Shmem_bytes Memory information field Shmem_bytes.
+# TYPE node_memory_Shmem_bytes gauge
+node_memory_Shmem_bytes 4.460544e+06
+# HELP node_memory_Slab_bytes Memory information field Slab_bytes.
+# TYPE node_memory_Slab_bytes gauge
+node_memory_Slab_bytes 9.3024256e+07
+# HELP node_memory_SwapCached_bytes Memory information field SwapCached_bytes.
+# TYPE node_memory_SwapCached_bytes gauge
+node_memory_SwapCached_bytes 0
+# HELP node_memory_SwapFree_bytes Memory information field SwapFree_bytes.
+# TYPE node_memory_SwapFree_bytes gauge
+node_memory_SwapFree_bytes 1.073741824e+09
+# HELP node_memory_SwapTotal_bytes Memory information field SwapTotal_bytes.
+# TYPE node_memory_SwapTotal_bytes gauge
+node_memory_SwapTotal_bytes 1.073741824e+09
+# HELP node_memory_Unevictable_bytes Memory information field Unevictable_bytes.
+# TYPE node_memory_Unevictable_bytes gauge
+node_memory_Unevictable_bytes 0
+# HELP node_memory_VmallocChunk_bytes Memory information field VmallocChunk_bytes.
+# TYPE node_memory_VmallocChunk_bytes gauge
+node_memory_VmallocChunk_bytes 0
+# HELP node_memory_VmallocTotal_bytes Memory information field VmallocTotal_bytes.
+# TYPE node_memory_VmallocTotal_bytes gauge
+node_memory_VmallocTotal_bytes 3.5184372087808e+13
+# HELP node_memory_VmallocUsed_bytes Memory information field VmallocUsed_bytes.
+# TYPE node_memory_VmallocUsed_bytes gauge
+node_memory_VmallocUsed_bytes 3.1141888e+07
+# HELP node_memory_WritebackTmp_bytes Memory information field WritebackTmp_bytes.
+# TYPE node_memory_WritebackTmp_bytes gauge
+node_memory_WritebackTmp_bytes 0
+# HELP node_memory_Writeback_bytes Memory information field Writeback_bytes.
+# TYPE node_memory_Writeback_bytes gauge
+node_memory_Writeback_bytes 0
+# HELP node_netstat_Icmp6_InErrors Statistic Icmp6InErrors.
+# TYPE node_netstat_Icmp6_InErrors untyped
+node_netstat_Icmp6_InErrors 0
+# HELP node_netstat_Icmp6_InMsgs Statistic Icmp6InMsgs.
+# TYPE node_netstat_Icmp6_InMsgs untyped
+node_netstat_Icmp6_InMsgs 0
+# HELP node_netstat_Icmp6_OutMsgs Statistic Icmp6OutMsgs.
+# TYPE node_netstat_Icmp6_OutMsgs untyped
+node_netstat_Icmp6_OutMsgs 39
+# HELP node_netstat_Icmp_InErrors Statistic IcmpInErrors.
+# TYPE node_netstat_Icmp_InErrors untyped
+node_netstat_Icmp_InErrors 0
+# HELP node_netstat_Icmp_InMsgs Statistic IcmpInMsgs.
+# TYPE node_netstat_Icmp_InMsgs untyped
+node_netstat_Icmp_InMsgs 0
+# HELP node_netstat_Icmp_OutMsgs Statistic IcmpOutMsgs.
+# TYPE node_netstat_Icmp_OutMsgs untyped
+node_netstat_Icmp_OutMsgs 0
+# HELP node_netstat_Ip6_InOctets Statistic Ip6InOctets.
+# TYPE node_netstat_Ip6_InOctets untyped
+node_netstat_Ip6_InOctets 36304
+# HELP node_netstat_Ip6_OutOctets Statistic Ip6OutOctets.
+# TYPE node_netstat_Ip6_OutOctets untyped
+node_netstat_Ip6_OutOctets 31582
+# HELP node_netstat_IpExt_InOctets Statistic IpExtInOctets.
+# TYPE node_netstat_IpExt_InOctets untyped
+node_netstat_IpExt_InOctets 1.99765497e+08
+# HELP node_netstat_IpExt_OutOctets Statistic IpExtOutOctets.
+# TYPE node_netstat_IpExt_OutOctets untyped
+node_netstat_IpExt_OutOctets 4.87232e+06
+# HELP node_netstat_Ip_Forwarding Statistic IpForwarding.
+# TYPE node_netstat_Ip_Forwarding untyped
+node_netstat_Ip_Forwarding 1
+# HELP node_netstat_TcpExt_ListenDrops Statistic TcpExtListenDrops.
+# TYPE node_netstat_TcpExt_ListenDrops untyped
+node_netstat_TcpExt_ListenDrops 0
+# HELP node_netstat_TcpExt_ListenOverflows Statistic TcpExtListenOverflows.
+# TYPE node_netstat_TcpExt_ListenOverflows untyped
+node_netstat_TcpExt_ListenOverflows 0
+# HELP node_netstat_TcpExt_SyncookiesFailed Statistic TcpExtSyncookiesFailed.
+# TYPE node_netstat_TcpExt_SyncookiesFailed untyped
+node_netstat_TcpExt_SyncookiesFailed 0
+# HELP node_netstat_TcpExt_SyncookiesRecv Statistic TcpExtSyncookiesRecv.
+# TYPE node_netstat_TcpExt_SyncookiesRecv untyped
+node_netstat_TcpExt_SyncookiesRecv 0
+# HELP node_netstat_TcpExt_SyncookiesSent Statistic TcpExtSyncookiesSent.
+# TYPE node_netstat_TcpExt_SyncookiesSent untyped
+node_netstat_TcpExt_SyncookiesSent 0
+# HELP node_netstat_TcpExt_TCPOFOQueue Statistic TcpExtTCPOFOQueue.
+# TYPE node_netstat_TcpExt_TCPOFOQueue untyped
+node_netstat_TcpExt_TCPOFOQueue 274
+# HELP node_netstat_TcpExt_TCPRcvQDrop Statistic TcpExtTCPRcvQDrop.
+# TYPE node_netstat_TcpExt_TCPRcvQDrop untyped
+node_netstat_TcpExt_TCPRcvQDrop 0
+# HELP node_netstat_TcpExt_TCPSynRetrans Statistic TcpExtTCPSynRetrans.
+# TYPE node_netstat_TcpExt_TCPSynRetrans untyped
+node_netstat_TcpExt_TCPSynRetrans 28
+# HELP node_netstat_TcpExt_TCPTimeouts Statistic TcpExtTCPTimeouts.
+# TYPE node_netstat_TcpExt_TCPTimeouts untyped
+node_netstat_TcpExt_TCPTimeouts 42
+# HELP node_netstat_Tcp_ActiveOpens Statistic TcpActiveOpens.
+# TYPE node_netstat_Tcp_ActiveOpens untyped
+node_netstat_Tcp_ActiveOpens 90
+# HELP node_netstat_Tcp_CurrEstab Statistic TcpCurrEstab.
+# TYPE node_netstat_Tcp_CurrEstab untyped
+node_netstat_Tcp_CurrEstab 6
+# HELP node_netstat_Tcp_InErrs Statistic TcpInErrs.
+# TYPE node_netstat_Tcp_InErrs untyped
+node_netstat_Tcp_InErrs 4
+# HELP node_netstat_Tcp_InSegs Statistic TcpInSegs.
+# TYPE node_netstat_Tcp_InSegs untyped
+node_netstat_Tcp_InSegs 51259
+# HELP node_netstat_Tcp_OutRsts Statistic TcpOutRsts.
+# TYPE node_netstat_Tcp_OutRsts untyped
+node_netstat_Tcp_OutRsts 30
+# HELP node_netstat_Tcp_OutSegs Statistic TcpOutSegs.
+# TYPE node_netstat_Tcp_OutSegs untyped
+node_netstat_Tcp_OutSegs 23294
+# HELP node_netstat_Tcp_PassiveOpens Statistic TcpPassiveOpens.
+# TYPE node_netstat_Tcp_PassiveOpens untyped
+node_netstat_Tcp_PassiveOpens 26
+# HELP node_netstat_Tcp_RetransSegs Statistic TcpRetransSegs.
+# TYPE node_netstat_Tcp_RetransSegs untyped
+node_netstat_Tcp_RetransSegs 50
+# HELP node_netstat_Udp6_InDatagrams Statistic Udp6InDatagrams.
+# TYPE node_netstat_Udp6_InDatagrams untyped
+node_netstat_Udp6_InDatagrams 0
+# HELP node_netstat_Udp6_InErrors Statistic Udp6InErrors.
+# TYPE node_netstat_Udp6_InErrors untyped
+node_netstat_Udp6_InErrors 0
+# HELP node_netstat_Udp6_NoPorts Statistic Udp6NoPorts.
+# TYPE node_netstat_Udp6_NoPorts untyped
+node_netstat_Udp6_NoPorts 0
+# HELP node_netstat_Udp6_OutDatagrams Statistic Udp6OutDatagrams.
+# TYPE node_netstat_Udp6_OutDatagrams untyped
+node_netstat_Udp6_OutDatagrams 0
+# HELP node_netstat_Udp6_RcvbufErrors Statistic Udp6RcvbufErrors.
+# TYPE node_netstat_Udp6_RcvbufErrors untyped
+node_netstat_Udp6_RcvbufErrors 0
+# HELP node_netstat_Udp6_SndbufErrors Statistic Udp6SndbufErrors.
+# TYPE node_netstat_Udp6_SndbufErrors untyped
+node_netstat_Udp6_SndbufErrors 0
+# HELP node_netstat_UdpLite6_InErrors Statistic UdpLite6InErrors.
+# TYPE node_netstat_UdpLite6_InErrors untyped
+node_netstat_UdpLite6_InErrors 0
+# HELP node_netstat_UdpLite_InErrors Statistic UdpLiteInErrors.
+# TYPE node_netstat_UdpLite_InErrors untyped
+node_netstat_UdpLite_InErrors 0
+# HELP node_netstat_Udp_InDatagrams Statistic UdpInDatagrams.
+# TYPE node_netstat_Udp_InDatagrams untyped
+node_netstat_Udp_InDatagrams 341
+# HELP node_netstat_Udp_InErrors Statistic UdpInErrors.
+# TYPE node_netstat_Udp_InErrors untyped
+node_netstat_Udp_InErrors 0
+# HELP node_netstat_Udp_NoPorts Statistic UdpNoPorts.
+# TYPE node_netstat_Udp_NoPorts untyped
+node_netstat_Udp_NoPorts 0
+# HELP node_netstat_Udp_OutDatagrams Statistic UdpOutDatagrams.
+# TYPE node_netstat_Udp_OutDatagrams untyped
+node_netstat_Udp_OutDatagrams 341
+# HELP node_netstat_Udp_RcvbufErrors Statistic UdpRcvbufErrors.
+# TYPE node_netstat_Udp_RcvbufErrors untyped
+node_netstat_Udp_RcvbufErrors 0
+# HELP node_netstat_Udp_SndbufErrors Statistic UdpSndbufErrors.
+# TYPE node_netstat_Udp_SndbufErrors untyped
+node_netstat_Udp_SndbufErrors 0
+# HELP node_network_address_assign_type Network device property: address_assign_type
+# TYPE node_network_address_assign_type gauge
+node_network_address_assign_type{device="docker0"} 3
+node_network_address_assign_type{device="eth0"} 0
+node_network_address_assign_type{device="lo"} 0
+node_network_address_assign_type{device="veth8491186"} 3
+# HELP node_network_carrier Network device property: carrier
+# TYPE node_network_carrier gauge
+node_network_carrier{device="docker0"} 1
+node_network_carrier{device="eth0"} 1
+node_network_carrier{device="lo"} 1
+node_network_carrier{device="veth8491186"} 1
+# HELP node_network_carrier_changes_total Network device property: carrier_changes_total
+# TYPE node_network_carrier_changes_total counter
+node_network_carrier_changes_total{device="docker0"} 4
+node_network_carrier_changes_total{device="eth0"} 3
+node_network_carrier_changes_total{device="lo"} 0
+node_network_carrier_changes_total{device="veth8491186"} 2
+# HELP node_network_carrier_down_changes_total Network device property: carrier_down_changes_total
+# TYPE node_network_carrier_down_changes_total counter
+node_network_carrier_down_changes_total{device="docker0"} 2
+node_network_carrier_down_changes_total{device="eth0"} 1
+node_network_carrier_down_changes_total{device="lo"} 0
+node_network_carrier_down_changes_total{device="veth8491186"} 1
+# HELP node_network_carrier_up_changes_total Network device property: carrier_up_changes_total
+# TYPE node_network_carrier_up_changes_total counter
+node_network_carrier_up_changes_total{device="docker0"} 2
+node_network_carrier_up_changes_total{device="eth0"} 2
+node_network_carrier_up_changes_total{device="lo"} 0
+node_network_carrier_up_changes_total{device="veth8491186"} 1
+# HELP node_network_device_id Network device property: device_id
+# TYPE node_network_device_id gauge
+node_network_device_id{device="docker0"} 0
+node_network_device_id{device="eth0"} 0
+node_network_device_id{device="lo"} 0
+node_network_device_id{device="veth8491186"} 0
+# HELP node_network_dormant Network device property: dormant
+# TYPE node_network_dormant gauge
+node_network_dormant{device="docker0"} 0
+node_network_dormant{device="eth0"} 0
+node_network_dormant{device="lo"} 0
+node_network_dormant{device="veth8491186"} 0
+# HELP node_network_flags Network device property: flags
+# TYPE node_network_flags gauge
+node_network_flags{device="docker0"} 4099
+node_network_flags{device="eth0"} 4099
+node_network_flags{device="lo"} 9
+node_network_flags{device="veth8491186"} 4867
+# HELP node_network_iface_id Network device property: iface_id
+# TYPE node_network_iface_id gauge
+node_network_iface_id{device="docker0"} 3
+node_network_iface_id{device="eth0"} 2
+node_network_iface_id{device="lo"} 1
+node_network_iface_id{device="veth8491186"} 6
+# HELP node_network_iface_link Network device property: iface_link
+# TYPE node_network_iface_link gauge
+node_network_iface_link{device="docker0"} 3
+node_network_iface_link{device="eth0"} 2
+node_network_iface_link{device="lo"} 1
+node_network_iface_link{device="veth8491186"} 2
+# HELP node_network_iface_link_mode Network device property: iface_link_mode
+# TYPE node_network_iface_link_mode gauge
+node_network_iface_link_mode{device="docker0"} 0
+node_network_iface_link_mode{device="eth0"} 0
+node_network_iface_link_mode{device="lo"} 0
+node_network_iface_link_mode{device="veth8491186"} 0
+# HELP node_network_info Non-numeric data from /sys/class/net/<iface>, value is always 1.
+# TYPE node_network_info gauge
+node_network_info{address="00:00:00:00:00:00",adminstate="up",broadcast="00:00:00:00:00:00",device="lo",duplex="",ifalias="",operstate="unknown"} 1
+node_network_info{address="00:15:5d:31:4b:e4",adminstate="up",broadcast="ff:ff:ff:ff:ff:ff",device="eth0",duplex="full",ifalias="",operstate="up"} 1
+node_network_info{address="ae:b8:4c:38:a5:c6",adminstate="up",broadcast="ff:ff:ff:ff:ff:ff",device="veth8491186",duplex="full",ifalias="",operstate="up"} 1
+node_network_info{address="da:76:9d:79:48:70",adminstate="up",broadcast="ff:ff:ff:ff:ff:ff",device="docker0",duplex="unknown",ifalias="",operstate="up"} 1
+# HELP node_network_mtu_bytes Network device property: mtu_bytes
+# TYPE node_network_mtu_bytes gauge
+node_network_mtu_bytes{device="docker0"} 1500
+node_network_mtu_bytes{device="eth0"} 1300
+node_network_mtu_bytes{device="lo"} 65536
+node_network_mtu_bytes{device="veth8491186"} 1500
+# HELP node_network_name_assign_type Network device property: name_assign_type
+# TYPE node_network_name_assign_type gauge
+node_network_name_assign_type{device="docker0"} 3
+node_network_name_assign_type{device="eth0"} 1
+node_network_name_assign_type{device="lo"} 2
+node_network_name_assign_type{device="veth8491186"} 3
+# HELP node_network_net_dev_group Network device property: net_dev_group
+# TYPE node_network_net_dev_group gauge
+node_network_net_dev_group{device="docker0"} 0
+node_network_net_dev_group{device="eth0"} 0
+node_network_net_dev_group{device="lo"} 0
+node_network_net_dev_group{device="veth8491186"} 0
+# HELP node_network_protocol_type Network device property: protocol_type
+# TYPE node_network_protocol_type gauge
+node_network_protocol_type{device="docker0"} 1
+node_network_protocol_type{device="eth0"} 1
+node_network_protocol_type{device="lo"} 772
+node_network_protocol_type{device="veth8491186"} 1
+# HELP node_network_receive_bytes_total Network device statistic receive_bytes.
+# TYPE node_network_receive_bytes_total counter
+node_network_receive_bytes_total{device="docker0"} 8826
+node_network_receive_bytes_total{device="eth0"} 2.04110092e+08
+node_network_receive_bytes_total{device="lo"} 3.641836e+06
+node_network_receive_bytes_total{device="veth8491186"} 10002
+# HELP node_network_receive_compressed_total Network device statistic receive_compressed.
+# TYPE node_network_receive_compressed_total counter
+node_network_receive_compressed_total{device="docker0"} 0
+node_network_receive_compressed_total{device="eth0"} 0
+node_network_receive_compressed_total{device="lo"} 0
+node_network_receive_compressed_total{device="veth8491186"} 0
+# HELP node_network_receive_drop_total Network device statistic receive_drop.
+# TYPE node_network_receive_drop_total counter
+node_network_receive_drop_total{device="docker0"} 0
+node_network_receive_drop_total{device="eth0"} 0
+node_network_receive_drop_total{device="lo"} 0
+node_network_receive_drop_total{device="veth8491186"} 0
+# HELP node_network_receive_errs_total Network device statistic receive_errs.
+# TYPE node_network_receive_errs_total counter
+node_network_receive_errs_total{device="docker0"} 0
+node_network_receive_errs_total{device="eth0"} 0
+node_network_receive_errs_total{device="lo"} 0
+node_network_receive_errs_total{device="veth8491186"} 0
+# HELP node_network_receive_fifo_total Network device statistic receive_fifo.
+# TYPE node_network_receive_fifo_total counter
+node_network_receive_fifo_total{device="docker0"} 0
+node_network_receive_fifo_total{device="eth0"} 0
+node_network_receive_fifo_total{device="lo"} 0
+node_network_receive_fifo_total{device="veth8491186"} 0
+# HELP node_network_receive_frame_total Network device statistic receive_frame.
+# TYPE node_network_receive_frame_total counter
+node_network_receive_frame_total{device="docker0"} 0
+node_network_receive_frame_total{device="eth0"} 0
+node_network_receive_frame_total{device="lo"} 0
+node_network_receive_frame_total{device="veth8491186"} 0
+# HELP node_network_receive_multicast_total Network device statistic receive_multicast.
+# TYPE node_network_receive_multicast_total counter
+node_network_receive_multicast_total{device="docker0"} 0
+node_network_receive_multicast_total{device="eth0"} 97
+node_network_receive_multicast_total{device="lo"} 0
+node_network_receive_multicast_total{device="veth8491186"} 0
+# HELP node_network_receive_nohandler_total Network device statistic receive_nohandler.
+# TYPE node_network_receive_nohandler_total counter
+node_network_receive_nohandler_total{device="docker0"} 0
+node_network_receive_nohandler_total{device="eth0"} 0
+node_network_receive_nohandler_total{device="lo"} 0
+node_network_receive_nohandler_total{device="veth8491186"} 0
+# HELP node_network_receive_packets_total Network device statistic receive_packets.
+# TYPE node_network_receive_packets_total counter
+node_network_receive_packets_total{device="docker0"} 87
+node_network_receive_packets_total{device="eth0"} 158477
+node_network_receive_packets_total{device="lo"} 3610
+node_network_receive_packets_total{device="veth8491186"} 86
+# HELP node_network_speed_bytes Network device property: speed_bytes
+# TYPE node_network_speed_bytes gauge
+node_network_speed_bytes{device="docker0"} 1.25e+09
+node_network_speed_bytes{device="eth0"} 1.25e+09
+node_network_speed_bytes{device="veth8491186"} 1.25e+09
+# HELP node_network_transmit_bytes_total Network device statistic transmit_bytes.
+# TYPE node_network_transmit_bytes_total counter
+node_network_transmit_bytes_total{device="docker0"} 9771
+node_network_transmit_bytes_total{device="eth0"} 1.534303e+06
+node_network_transmit_bytes_total{device="lo"} 3.641836e+06
+node_network_transmit_bytes_total{device="veth8491186"} 10401
+# HELP node_network_transmit_carrier_total Network device statistic transmit_carrier.
+# TYPE node_network_transmit_carrier_total counter
+node_network_transmit_carrier_total{device="docker0"} 0
+node_network_transmit_carrier_total{device="eth0"} 0
+node_network_transmit_carrier_total{device="lo"} 0
+node_network_transmit_carrier_total{device="veth8491186"} 0
+# HELP node_network_transmit_colls_total Network device statistic transmit_colls.
+# TYPE node_network_transmit_colls_total counter
+node_network_transmit_colls_total{device="docker0"} 0
+node_network_transmit_colls_total{device="eth0"} 0
+node_network_transmit_colls_total{device="lo"} 0
+node_network_transmit_colls_total{device="veth8491186"} 0
+# HELP node_network_transmit_compressed_total Network device statistic transmit_compressed.
+# TYPE node_network_transmit_compressed_total counter
+node_network_transmit_compressed_total{device="docker0"} 0
+node_network_transmit_compressed_total{device="eth0"} 0
+node_network_transmit_compressed_total{device="lo"} 0
+node_network_transmit_compressed_total{device="veth8491186"} 0
+# HELP node_network_transmit_drop_total Network device statistic transmit_drop.
+# TYPE node_network_transmit_drop_total counter
+node_network_transmit_drop_total{device="docker0"} 4
+node_network_transmit_drop_total{device="eth0"} 0
+node_network_transmit_drop_total{device="lo"} 0
+node_network_transmit_drop_total{device="veth8491186"} 0
+# HELP node_network_transmit_errs_total Network device statistic transmit_errs.
+# TYPE node_network_transmit_errs_total counter
+node_network_transmit_errs_total{device="docker0"} 0
+node_network_transmit_errs_total{device="eth0"} 0
+node_network_transmit_errs_total{device="lo"} 0
+node_network_transmit_errs_total{device="veth8491186"} 0
+# HELP node_network_transmit_fifo_total Network device statistic transmit_fifo.
+# TYPE node_network_transmit_fifo_total counter
+node_network_transmit_fifo_total{device="docker0"} 0
+node_network_transmit_fifo_total{device="eth0"} 0
+node_network_transmit_fifo_total{device="lo"} 0
+node_network_transmit_fifo_total{device="veth8491186"} 0
+# HELP node_network_transmit_packets_total Network device statistic transmit_packets.
+# TYPE node_network_transmit_packets_total counter
+node_network_transmit_packets_total{device="docker0"} 103
+node_network_transmit_packets_total{device="eth0"} 20005
+node_network_transmit_packets_total{device="lo"} 3610
+node_network_transmit_packets_total{device="veth8491186"} 112
+# HELP node_network_transmit_queue_length Network device property: transmit_queue_length
+# TYPE node_network_transmit_queue_length gauge
+node_network_transmit_queue_length{device="docker0"} 0
+node_network_transmit_queue_length{device="eth0"} 1000
+node_network_transmit_queue_length{device="lo"} 1000
+node_network_transmit_queue_length{device="veth8491186"} 0
+# HELP node_network_up Value is 1 if operstate is 'up', 0 otherwise.
+# TYPE node_network_up gauge
+node_network_up{device="docker0"} 1
+node_network_up{device="eth0"} 1
+node_network_up{device="lo"} 0
+node_network_up{device="veth8491186"} 1
+# HELP node_nf_conntrack_entries Number of currently allocated flow entries for connection tracking.
+# TYPE node_nf_conntrack_entries gauge
+node_nf_conntrack_entries 10
+# HELP node_nf_conntrack_entries_limit Maximum size of connection tracking table.
+# TYPE node_nf_conntrack_entries_limit gauge
+node_nf_conntrack_entries_limit 65536
+# HELP node_nf_conntrack_stat_drop Number of packets dropped due to conntrack failure.
+# TYPE node_nf_conntrack_stat_drop gauge
+node_nf_conntrack_stat_drop 0
+# HELP node_nf_conntrack_stat_early_drop Number of dropped conntrack entries to make room for new ones, if maximum table size was reached.
+# TYPE node_nf_conntrack_stat_early_drop gauge
+node_nf_conntrack_stat_early_drop 0
+# HELP node_nf_conntrack_stat_found Number of searched entries which were successful.
+# TYPE node_nf_conntrack_stat_found gauge
+node_nf_conntrack_stat_found 0
+# HELP node_nf_conntrack_stat_ignore Number of packets seen which are already connected to a conntrack entry.
+# TYPE node_nf_conntrack_stat_ignore gauge
+node_nf_conntrack_stat_ignore 0
+# HELP node_nf_conntrack_stat_insert Number of entries inserted into the list.
+# TYPE node_nf_conntrack_stat_insert gauge
+node_nf_conntrack_stat_insert 0
+# HELP node_nf_conntrack_stat_insert_failed Number of entries for which list insertion was attempted but failed.
+# TYPE node_nf_conntrack_stat_insert_failed gauge
+node_nf_conntrack_stat_insert_failed 0
+# HELP node_nf_conntrack_stat_invalid Number of packets seen which can not be tracked.
+# TYPE node_nf_conntrack_stat_invalid gauge
+node_nf_conntrack_stat_invalid 0
+# HELP node_nf_conntrack_stat_search_restart Number of conntrack table lookups which had to be restarted due to hashtable resizes.
+# TYPE node_nf_conntrack_stat_search_restart gauge
+node_nf_conntrack_stat_search_restart 0
+# HELP node_os_info A metric with a constant '1' value labeled by build_id, id, id_like, image_id, image_version, name, pretty_name, variant, variant_id, version, version_codename, version_id.
+# TYPE node_os_info gauge
+node_os_info{build_id="",id="ubuntu",id_like="debian",image_id="",image_version="",name="Ubuntu",pretty_name="Ubuntu 26.04.1 LTS",variant="",variant_id="",version="26.04.1 LTS (Resolute Raccoon)",version_codename="resolute",version_id="26.04"} 1
+# HELP node_os_version Metric containing the major.minor part of the OS version.
+# TYPE node_os_version gauge
+node_os_version{id="ubuntu",id_like="debian",name="Ubuntu"} 26.04
+# HELP node_power_supply_capacity capacity value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_capacity gauge
+node_power_supply_capacity{power_supply="BAT1"} 100
+# HELP node_power_supply_cyclecount cyclecount value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_cyclecount gauge
+node_power_supply_cyclecount{power_supply="BAT1"} -1
+# HELP node_power_supply_energy_full energy_full value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_energy_full gauge
+node_power_supply_energy_full{power_supply="BAT1"} 5
+# HELP node_power_supply_energy_full_design energy_full_design value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_energy_full_design gauge
+node_power_supply_energy_full_design{power_supply="BAT1"} 5
+# HELP node_power_supply_energy_watthour energy_watthour value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_energy_watthour gauge
+node_power_supply_energy_watthour{power_supply="BAT1"} 5
+# HELP node_power_supply_info info of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_info gauge
+node_power_supply_info{power_supply="AC1",type="Mains"} 1
+node_power_supply_info{capacity_level="Full",model_name="Microsoft Hyper-V Virtual Battery",power_supply="BAT1",serial_number="Virtual",status="Full",technology="Unknown",type="Battery"} 1
+# HELP node_power_supply_online online value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_online gauge
+node_power_supply_online{power_supply="AC1"} 1
+# HELP node_power_supply_power_watt power_watt value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_power_watt gauge
+node_power_supply_power_watt{power_supply="BAT1"} 0
+# HELP node_power_supply_present present value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_present gauge
+node_power_supply_present{power_supply="BAT1"} 1
+# HELP node_power_supply_voltage_min_design voltage_min_design value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_voltage_min_design gauge
+node_power_supply_voltage_min_design{power_supply="BAT1"} 5
+# HELP node_power_supply_voltage_volt voltage_volt value of /sys/class/power_supply/<power_supply>.
+# TYPE node_power_supply_voltage_volt gauge
+node_power_supply_voltage_volt{power_supply="BAT1"} 5
+# HELP node_pressure_cpu_waiting_seconds_total Total time in seconds that processes have waited for CPU time
+# TYPE node_pressure_cpu_waiting_seconds_total counter
+node_pressure_cpu_waiting_seconds_total 65.033272
+# HELP node_pressure_io_stalled_seconds_total Total time in seconds no process could make progress due to IO congestion
+# TYPE node_pressure_io_stalled_seconds_total counter
+node_pressure_io_stalled_seconds_total 17.654199000000002
+# HELP node_pressure_io_waiting_seconds_total Total time in seconds that processes have waited due to IO congestion
+# TYPE node_pressure_io_waiting_seconds_total counter
+node_pressure_io_waiting_seconds_total 26.0794
+# HELP node_pressure_memory_stalled_seconds_total Total time in seconds no process could make progress due to memory congestion
+# TYPE node_pressure_memory_stalled_seconds_total counter
+node_pressure_memory_stalled_seconds_total 0.017074000000000002
+# HELP node_pressure_memory_waiting_seconds_total Total time in seconds that processes have waited for memory
+# TYPE node_pressure_memory_waiting_seconds_total counter
+node_pressure_memory_waiting_seconds_total 0.017074000000000002
+# HELP node_procs_blocked Number of processes blocked waiting for I/O to complete.
+# TYPE node_procs_blocked gauge
+node_procs_blocked 0
+# HELP node_procs_running Number of processes in runnable state.
+# TYPE node_procs_running gauge
+node_procs_running 1
+# HELP node_reboot_required Node reboot is required for software updates.
+# TYPE node_reboot_required gauge
+node_reboot_required 0
+# HELP node_scrape_collector_duration_seconds node_exporter: Duration of a collector scrape.
+# TYPE node_scrape_collector_duration_seconds gauge
+node_scrape_collector_duration_seconds{collector="arp"} 0.064408611
+node_scrape_collector_duration_seconds{collector="bcache"} 3.1264e-05
+node_scrape_collector_duration_seconds{collector="bonding"} 0.000173937
+node_scrape_collector_duration_seconds{collector="btrfs"} 0.010006054
+node_scrape_collector_duration_seconds{collector="conntrack"} 0.06529989
+node_scrape_collector_duration_seconds{collector="cpu"} 0.017320473
+node_scrape_collector_duration_seconds{collector="cpufreq"} 0.001190001
+node_scrape_collector_duration_seconds{collector="diskstats"} 0.036084289
+node_scrape_collector_duration_seconds{collector="dmi"} 1.8771e-05
+node_scrape_collector_duration_seconds{collector="edac"} 0.000136229
+node_scrape_collector_duration_seconds{collector="entropy"} 0.001083593
+node_scrape_collector_duration_seconds{collector="fibrechannel"} 0.000950929
+node_scrape_collector_duration_seconds{collector="filefd"} 0.014201916
+node_scrape_collector_duration_seconds{collector="filesystem"} 0.030535203
+node_scrape_collector_duration_seconds{collector="hwmon"} 0.010495273
+node_scrape_collector_duration_seconds{collector="infiniband"} 0.000194569
+node_scrape_collector_duration_seconds{collector="ipvs"} 0.000558167
+node_scrape_collector_duration_seconds{collector="loadavg"} 0.000144847
+node_scrape_collector_duration_seconds{collector="mdadm"} 0.000139767
+node_scrape_collector_duration_seconds{collector="meminfo"} 0.001770877
+node_scrape_collector_duration_seconds{collector="netclass"} 0.115856927
+node_scrape_collector_duration_seconds{collector="netdev"} 0.002304518
+node_scrape_collector_duration_seconds{collector="netstat"} 0.065923723
+node_scrape_collector_duration_seconds{collector="nfs"} 0.000120854
+node_scrape_collector_duration_seconds{collector="nfsd"} 0.000150943
+node_scrape_collector_duration_seconds{collector="nvme"} 0.000252783
+node_scrape_collector_duration_seconds{collector="os"} 0.000992255
+node_scrape_collector_duration_seconds{collector="powersupplyclass"} 0.081423796
+node_scrape_collector_duration_seconds{collector="pressure"} 0.065113335
+node_scrape_collector_duration_seconds{collector="rapl"} 0.001134671
+node_scrape_collector_duration_seconds{collector="schedstat"} 0.000151426
+node_scrape_collector_duration_seconds{collector="selinux"} 5.8775e-05
+node_scrape_collector_duration_seconds{collector="sockstat"} 0.002963844
+node_scrape_collector_duration_seconds{collector="softnet"} 0.000927086
+node_scrape_collector_duration_seconds{collector="stat"} 0.000957482
+node_scrape_collector_duration_seconds{collector="systemd"} 0.241608401
+node_scrape_collector_duration_seconds{collector="tapestats"} 0.000317046
+node_scrape_collector_duration_seconds{collector="textfile"} 0.004131358
+node_scrape_collector_duration_seconds{collector="thermal_zone"} 0.030763707
+node_scrape_collector_duration_seconds{collector="time"} 0.001490217
+node_scrape_collector_duration_seconds{collector="timex"} 0.000231546
+node_scrape_collector_duration_seconds{collector="udp_queues"} 0.088170792
+node_scrape_collector_duration_seconds{collector="uname"} 0.000633414
+node_scrape_collector_duration_seconds{collector="vmstat"} 0.000567535
+node_scrape_collector_duration_seconds{collector="watchdog"} 0.000120764
+node_scrape_collector_duration_seconds{collector="xfs"} 0.000562708
+node_scrape_collector_duration_seconds{collector="zfs"} 0.000153753
+# HELP node_scrape_collector_success node_exporter: Whether a collector succeeded.
+# TYPE node_scrape_collector_success gauge
+node_scrape_collector_success{collector="arp"} 1
+node_scrape_collector_success{collector="bcache"} 1
+node_scrape_collector_success{collector="bonding"} 0
+node_scrape_collector_success{collector="btrfs"} 1
+node_scrape_collector_success{collector="conntrack"} 1
+node_scrape_collector_success{collector="cpu"} 1
+node_scrape_collector_success{collector="cpufreq"} 1
+node_scrape_collector_success{collector="diskstats"} 1
+node_scrape_collector_success{collector="dmi"} 0
+node_scrape_collector_success{collector="edac"} 1
+node_scrape_collector_success{collector="entropy"} 1
+node_scrape_collector_success{collector="fibrechannel"} 1
+node_scrape_collector_success{collector="filefd"} 1
+node_scrape_collector_success{collector="filesystem"} 1
+node_scrape_collector_success{collector="hwmon"} 1
+node_scrape_collector_success{collector="infiniband"} 0
+node_scrape_collector_success{collector="ipvs"} 0
+node_scrape_collector_success{collector="loadavg"} 1
+node_scrape_collector_success{collector="mdadm"} 0
+node_scrape_collector_success{collector="meminfo"} 1
+node_scrape_collector_success{collector="netclass"} 1
+node_scrape_collector_success{collector="netdev"} 1
+node_scrape_collector_success{collector="netstat"} 1
+node_scrape_collector_success{collector="nfs"} 0
+node_scrape_collector_success{collector="nfsd"} 0
+node_scrape_collector_success{collector="nvme"} 1
+node_scrape_collector_success{collector="os"} 1
+node_scrape_collector_success{collector="powersupplyclass"} 1
+node_scrape_collector_success{collector="pressure"} 1
+node_scrape_collector_success{collector="rapl"} 0
+node_scrape_collector_success{collector="schedstat"} 0
+node_scrape_collector_success{collector="selinux"} 1
+node_scrape_collector_success{collector="sockstat"} 1
+node_scrape_collector_success{collector="softnet"} 1
+node_scrape_collector_success{collector="stat"} 1
+node_scrape_collector_success{collector="systemd"} 1
+node_scrape_collector_success{collector="tapestats"} 0
+node_scrape_collector_success{collector="textfile"} 1
+node_scrape_collector_success{collector="thermal_zone"} 1
+node_scrape_collector_success{collector="time"} 1
+node_scrape_collector_success{collector="timex"} 1
+node_scrape_collector_success{collector="udp_queues"} 1
+node_scrape_collector_success{collector="uname"} 1
+node_scrape_collector_success{collector="vmstat"} 1
+node_scrape_collector_success{collector="watchdog"} 1
+node_scrape_collector_success{collector="xfs"} 1
+node_scrape_collector_success{collector="zfs"} 0
+# HELP node_selinux_enabled SELinux is enabled, 1 is true, 0 is false
+# TYPE node_selinux_enabled gauge
+node_selinux_enabled 0
+# HELP node_sockstat_FRAG6_inuse Number of FRAG6 sockets in state inuse.
+# TYPE node_sockstat_FRAG6_inuse gauge
+node_sockstat_FRAG6_inuse 0
+# HELP node_sockstat_FRAG6_memory Number of FRAG6 sockets in state memory.
+# TYPE node_sockstat_FRAG6_memory gauge
+node_sockstat_FRAG6_memory 0
+# HELP node_sockstat_FRAG_inuse Number of FRAG sockets in state inuse.
+# TYPE node_sockstat_FRAG_inuse gauge
+node_sockstat_FRAG_inuse 0
+# HELP node_sockstat_FRAG_memory Number of FRAG sockets in state memory.
+# TYPE node_sockstat_FRAG_memory gauge
+node_sockstat_FRAG_memory 0
+# HELP node_sockstat_RAW6_inuse Number of RAW6 sockets in state inuse.
+# TYPE node_sockstat_RAW6_inuse gauge
+node_sockstat_RAW6_inuse 0
+# HELP node_sockstat_RAW_inuse Number of RAW sockets in state inuse.
+# TYPE node_sockstat_RAW_inuse gauge
+node_sockstat_RAW_inuse 0
+# HELP node_sockstat_TCP6_inuse Number of TCP6 sockets in state inuse.
+# TYPE node_sockstat_TCP6_inuse gauge
+node_sockstat_TCP6_inuse 9
+# HELP node_sockstat_TCP_alloc Number of TCP sockets in state alloc.
+# TYPE node_sockstat_TCP_alloc gauge
+node_sockstat_TCP_alloc 20
+# HELP node_sockstat_TCP_inuse Number of TCP sockets in state inuse.
+# TYPE node_sockstat_TCP_inuse gauge
+node_sockstat_TCP_inuse 9
+# HELP node_sockstat_TCP_mem Number of TCP sockets in state mem.
+# TYPE node_sockstat_TCP_mem gauge
+node_sockstat_TCP_mem 120
+# HELP node_sockstat_TCP_mem_bytes Number of TCP sockets in state mem_bytes.
+# TYPE node_sockstat_TCP_mem_bytes gauge
+node_sockstat_TCP_mem_bytes 491520
+# HELP node_sockstat_TCP_orphan Number of TCP sockets in state orphan.
+# TYPE node_sockstat_TCP_orphan gauge
+node_sockstat_TCP_orphan 0
+# HELP node_sockstat_TCP_tw Number of TCP sockets in state tw.
+# TYPE node_sockstat_TCP_tw gauge
+node_sockstat_TCP_tw 2
+# HELP node_sockstat_UDP6_inuse Number of UDP6 sockets in state inuse.
+# TYPE node_sockstat_UDP6_inuse gauge
+node_sockstat_UDP6_inuse 2
+# HELP node_sockstat_UDPLITE6_inuse Number of UDPLITE6 sockets in state inuse.
+# TYPE node_sockstat_UDPLITE6_inuse gauge
+node_sockstat_UDPLITE6_inuse 0
+# HELP node_sockstat_UDPLITE_inuse Number of UDPLITE sockets in state inuse.
+# TYPE node_sockstat_UDPLITE_inuse gauge
+node_sockstat_UDPLITE_inuse 0
+# HELP node_sockstat_UDP_inuse Number of UDP sockets in state inuse.
+# TYPE node_sockstat_UDP_inuse gauge
+node_sockstat_UDP_inuse 5
+# HELP node_sockstat_UDP_mem Number of UDP sockets in state mem.
+# TYPE node_sockstat_UDP_mem gauge
+node_sockstat_UDP_mem 0
+# HELP node_sockstat_UDP_mem_bytes Number of UDP sockets in state mem_bytes.
+# TYPE node_sockstat_UDP_mem_bytes gauge
+node_sockstat_UDP_mem_bytes 0
+# HELP node_sockstat_sockets_used Number of IPv4 sockets in use.
+# TYPE node_sockstat_sockets_used gauge
+node_sockstat_sockets_used 269
+# HELP node_softnet_backlog_len Softnet backlog status
+# TYPE node_softnet_backlog_len gauge
+node_softnet_backlog_len{cpu="0"} 0
+node_softnet_backlog_len{cpu="1"} 0
+node_softnet_backlog_len{cpu="2"} 0
+node_softnet_backlog_len{cpu="3"} 0
+# HELP node_softnet_cpu_collision_total Number of collision occur while obtaining device lock while transmitting
+# TYPE node_softnet_cpu_collision_total counter
+node_softnet_cpu_collision_total{cpu="0"} 0
+node_softnet_cpu_collision_total{cpu="1"} 0
+node_softnet_cpu_collision_total{cpu="2"} 0
+node_softnet_cpu_collision_total{cpu="3"} 0
+# HELP node_softnet_dropped_total Number of dropped packets
+# TYPE node_softnet_dropped_total counter
+node_softnet_dropped_total{cpu="0"} 0
+node_softnet_dropped_total{cpu="1"} 0
+node_softnet_dropped_total{cpu="2"} 0
+node_softnet_dropped_total{cpu="3"} 0
+# HELP node_softnet_flow_limit_count_total Number of times flow limit has been reached
+# TYPE node_softnet_flow_limit_count_total counter
+node_softnet_flow_limit_count_total{cpu="0"} 0
+node_softnet_flow_limit_count_total{cpu="1"} 0
+node_softnet_flow_limit_count_total{cpu="2"} 0
+node_softnet_flow_limit_count_total{cpu="3"} 0
+# HELP node_softnet_processed_total Number of processed packets
+# TYPE node_softnet_processed_total counter
+node_softnet_processed_total{cpu="0"} 30455
+node_softnet_processed_total{cpu="1"} 8223
+node_softnet_processed_total{cpu="2"} 4936
+node_softnet_processed_total{cpu="3"} 8394
+# HELP node_softnet_received_rps_total Number of times cpu woken up received_rps
+# TYPE node_softnet_received_rps_total counter
+node_softnet_received_rps_total{cpu="0"} 0
+node_softnet_received_rps_total{cpu="1"} 0
+node_softnet_received_rps_total{cpu="2"} 0
+node_softnet_received_rps_total{cpu="3"} 0
+# HELP node_softnet_times_squeezed_total Number of times processing packets ran out of quota
+# TYPE node_softnet_times_squeezed_total counter
+node_softnet_times_squeezed_total{cpu="0"} 59
+node_softnet_times_squeezed_total{cpu="1"} 67
+node_softnet_times_squeezed_total{cpu="2"} 61
+node_softnet_times_squeezed_total{cpu="3"} 51
+# HELP node_systemd_socket_accepted_connections_total Total number of accepted socket connections
+# TYPE node_systemd_socket_accepted_connections_total counter
+node_systemd_socket_accepted_connections_total{name="apport-forward.socket"} 0
+node_systemd_socket_accepted_connections_total{name="dbus.socket"} 0
+node_systemd_socket_accepted_connections_total{name="docker.socket"} 0
+node_systemd_socket_accepted_connections_total{name="polkit-agent-helper.socket"} 0
+node_systemd_socket_accepted_connections_total{name="snapd.socket"} 0
+node_systemd_socket_accepted_connections_total{name="ssh.socket"} 0
+node_systemd_socket_accepted_connections_total{name="sshd-unix-local.socket"} 0
+node_systemd_socket_accepted_connections_total{name="syslog.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-ask-password.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-creds.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-factory-reset.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-hostnamed.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-journald-audit.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-journald-dev-log.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-journald.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-logind-varlink.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-mute-console.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-networkd-resolve-hook.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-networkd-varlink.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-networkd.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-pcrextend.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-pcrlock.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-resolved-monitor.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-resolved-varlink.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-sysext.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-udevd-control.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-udevd-kernel.socket"} 0
+node_systemd_socket_accepted_connections_total{name="systemd-udevd-varlink.socket"} 0
+# HELP node_systemd_socket_current_connections Current number of socket connections
+# TYPE node_systemd_socket_current_connections gauge
+node_systemd_socket_current_connections{name="apport-forward.socket"} 0
+node_systemd_socket_current_connections{name="dbus.socket"} 0
+node_systemd_socket_current_connections{name="docker.socket"} 0
+node_systemd_socket_current_connections{name="polkit-agent-helper.socket"} 0
+node_systemd_socket_current_connections{name="snapd.socket"} 0
+node_systemd_socket_current_connections{name="ssh.socket"} 0
+node_systemd_socket_current_connections{name="sshd-unix-local.socket"} 0
+node_systemd_socket_current_connections{name="syslog.socket"} 0
+node_systemd_socket_current_connections{name="systemd-ask-password.socket"} 0
+node_systemd_socket_current_connections{name="systemd-creds.socket"} 0
+node_systemd_socket_current_connections{name="systemd-factory-reset.socket"} 0
+node_systemd_socket_current_connections{name="systemd-hostnamed.socket"} 0
+node_systemd_socket_current_connections{name="systemd-journald-audit.socket"} 0
+node_systemd_socket_current_connections{name="systemd-journald-dev-log.socket"} 0
+node_systemd_socket_current_connections{name="systemd-journald.socket"} 0
+node_systemd_socket_current_connections{name="systemd-logind-varlink.socket"} 0
+node_systemd_socket_current_connections{name="systemd-mute-console.socket"} 0
+node_systemd_socket_current_connections{name="systemd-networkd-resolve-hook.socket"} 0
+node_systemd_socket_current_connections{name="systemd-networkd-varlink.socket"} 0
+node_systemd_socket_current_connections{name="systemd-networkd.socket"} 0
+node_systemd_socket_current_connections{name="systemd-pcrextend.socket"} 0
+node_systemd_socket_current_connections{name="systemd-pcrlock.socket"} 0
+node_systemd_socket_current_connections{name="systemd-resolved-monitor.socket"} 0
+node_systemd_socket_current_connections{name="systemd-resolved-varlink.socket"} 0
+node_systemd_socket_current_connections{name="systemd-sysext.socket"} 0
+node_systemd_socket_current_connections{name="systemd-udevd-control.socket"} 0
+node_systemd_socket_current_connections{name="systemd-udevd-kernel.socket"} 0
+node_systemd_socket_current_connections{name="systemd-udevd-varlink.socket"} 0
+# HELP node_systemd_socket_refused_connections_total Total number of refused socket connections
+# TYPE node_systemd_socket_refused_connections_total gauge
+node_systemd_socket_refused_connections_total{name="apport-forward.socket"} 0
+node_systemd_socket_refused_connections_total{name="dbus.socket"} 0
+node_systemd_socket_refused_connections_total{name="docker.socket"} 0
+node_systemd_socket_refused_connections_total{name="polkit-agent-helper.socket"} 0
+node_systemd_socket_refused_connections_total{name="snapd.socket"} 0
+node_systemd_socket_refused_connections_total{name="ssh.socket"} 0
+node_systemd_socket_refused_connections_total{name="sshd-unix-local.socket"} 0
+node_systemd_socket_refused_connections_total{name="syslog.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-ask-password.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-creds.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-factory-reset.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-hostnamed.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-journald-audit.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-journald-dev-log.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-journald.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-logind-varlink.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-mute-console.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-networkd-resolve-hook.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-networkd-varlink.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-networkd.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-pcrextend.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-pcrlock.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-resolved-monitor.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-resolved-varlink.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-sysext.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-udevd-control.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-udevd-kernel.socket"} 0
+node_systemd_socket_refused_connections_total{name="systemd-udevd-varlink.socket"} 0
+# HELP node_systemd_system_running Whether the system is operational (see 'systemctl is-system-running')
+# TYPE node_systemd_system_running gauge
+node_systemd_system_running 1
+# HELP node_systemd_timer_last_trigger_seconds Seconds since epoch of last trigger.
+# TYPE node_systemd_timer_last_trigger_seconds gauge
+node_systemd_timer_last_trigger_seconds{name="apport-autoreport.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="apt-daily-upgrade.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="apt-daily.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="dpkg-db-backup.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="e2scrub_all.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="fstrim.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="logrotate.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="man-db.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="motd-news.timer"} 1.796149622713784e+09
+node_systemd_timer_last_trigger_seconds{name="prometheus-node-exporter-apt.timer"} 1.796150526416399e+09
+node_systemd_timer_last_trigger_seconds{name="prometheus-node-exporter-ipmitool-sensor.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="prometheus-node-exporter-mellanox-hca-temp.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="prometheus-node-exporter-nvme.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="prometheus-node-exporter-smartmon.timer"} 1.79615052647517e+09
+node_systemd_timer_last_trigger_seconds{name="snapd.snap-repair.timer"} 0
+node_systemd_timer_last_trigger_seconds{name="systemd-tmpfiles-clean.timer"} 1.79614891879003e+09
+node_systemd_timer_last_trigger_seconds{name="ua-timer.timer"} 0
+# HELP node_systemd_unit_state Systemd unit
+# TYPE node_systemd_unit_state gauge
+node_systemd_unit_state{name="apparmor.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="apparmor.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="apparmor.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="apparmor.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="apparmor.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="apport-autoreport.path",state="activating",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.path",state="active",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.path",state="deactivating",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.path",state="failed",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.path",state="inactive",type=""} 1
+node_systemd_unit_state{name="apport-autoreport.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="apport-autoreport.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="apport-autoreport.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="apport-autoreport.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="apport-autoreport.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="apport-autoreport.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.timer",state="active",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="apport-autoreport.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="apport-forward.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="apport-forward.socket",state="active",type=""} 1
+node_systemd_unit_state{name="apport-forward.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="apport-forward.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="apport-forward.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="apport.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="apport.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="apport.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="apport.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="apport.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="apt-daily-upgrade.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily-upgrade.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily-upgrade.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily-upgrade.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily-upgrade.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="apt-daily-upgrade.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="apt-daily-upgrade.timer",state="active",type=""} 1
+node_systemd_unit_state{name="apt-daily-upgrade.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="apt-daily-upgrade.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="apt-daily-upgrade.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="apt-daily.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="apt-daily.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="apt-daily.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="apt-daily.timer",state="active",type=""} 1
+node_systemd_unit_state{name="apt-daily.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="apt-daily.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="apt-daily.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="chrony.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="chrony.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="chrony.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="chrony.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="chrony.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="console-setup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="console-setup.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="console-setup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="console-setup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="console-setup.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="containerd.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="containerd.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="containerd.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="containerd.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="containerd.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="cron.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="cron.service",state="active",type="simple"} 1
+node_systemd_unit_state{name="cron.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="cron.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="cron.service",state="inactive",type="simple"} 0
+node_systemd_unit_state{name="dbus.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="dbus.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="dbus.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="dbus.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="dbus.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="dbus.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="dbus.socket",state="active",type=""} 1
+node_systemd_unit_state{name="dbus.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="dbus.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="dbus.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="dmesg.service",state="activating",type="idle"} 0
+node_systemd_unit_state{name="dmesg.service",state="active",type="idle"} 0
+node_systemd_unit_state{name="dmesg.service",state="deactivating",type="idle"} 0
+node_systemd_unit_state{name="dmesg.service",state="failed",type="idle"} 0
+node_systemd_unit_state{name="dmesg.service",state="inactive",type="idle"} 1
+node_systemd_unit_state{name="docker.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="docker.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="docker.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="docker.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="docker.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="docker.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="docker.socket",state="active",type=""} 1
+node_systemd_unit_state{name="docker.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="docker.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="docker.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="dpkg-db-backup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="dpkg-db-backup.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="dpkg-db-backup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="dpkg-db-backup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="dpkg-db-backup.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="dpkg-db-backup.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="dpkg-db-backup.timer",state="active",type=""} 1
+node_systemd_unit_state{name="dpkg-db-backup.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="dpkg-db-backup.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="dpkg-db-backup.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="e2scrub_all.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_all.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_all.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_all.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_all.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="e2scrub_all.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="e2scrub_all.timer",state="active",type=""} 1
+node_systemd_unit_state{name="e2scrub_all.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="e2scrub_all.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="e2scrub_all.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="e2scrub_reap.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_reap.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_reap.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_reap.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="e2scrub_reap.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="emergency.service",state="activating",type="idle"} 0
+node_systemd_unit_state{name="emergency.service",state="active",type="idle"} 0
+node_systemd_unit_state{name="emergency.service",state="deactivating",type="idle"} 0
+node_systemd_unit_state{name="emergency.service",state="failed",type="idle"} 0
+node_systemd_unit_state{name="emergency.service",state="inactive",type="idle"} 1
+node_systemd_unit_state{name="fstrim.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="fstrim.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="fstrim.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="fstrim.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="fstrim.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="fstrim.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="fstrim.timer",state="active",type=""} 0
+node_systemd_unit_state{name="fstrim.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="fstrim.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="fstrim.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="getty-static.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="getty-static.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="getty-static.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="getty-static.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="getty-static.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="getty@tty1.service",state="activating",type="idle"} 0
+node_systemd_unit_state{name="getty@tty1.service",state="active",type="idle"} 1
+node_systemd_unit_state{name="getty@tty1.service",state="deactivating",type="idle"} 0
+node_systemd_unit_state{name="getty@tty1.service",state="failed",type="idle"} 0
+node_systemd_unit_state{name="getty@tty1.service",state="inactive",type="idle"} 0
+node_systemd_unit_state{name="initrd-cleanup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-cleanup.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-cleanup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-cleanup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-cleanup.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="initrd-parse-etc.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-parse-etc.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-parse-etc.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-parse-etc.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-parse-etc.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="initrd-switch-root.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-switch-root.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-switch-root.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-switch-root.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-switch-root.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="initrd-udevadm-cleanup-db.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-udevadm-cleanup-db.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-udevadm-cleanup-db.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-udevadm-cleanup-db.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="initrd-udevadm-cleanup-db.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="keyboard-setup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="keyboard-setup.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="keyboard-setup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="keyboard-setup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="keyboard-setup.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="kmod-static-nodes.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="kmod-static-nodes.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="kmod-static-nodes.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="kmod-static-nodes.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="kmod-static-nodes.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="landscape-client.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="landscape-client.service",state="active",type="simple"} 0
+node_systemd_unit_state{name="landscape-client.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="landscape-client.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="landscape-client.service",state="inactive",type="simple"} 1
+node_systemd_unit_state{name="ldconfig.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="ldconfig.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="ldconfig.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="ldconfig.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="ldconfig.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="logrotate.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="logrotate.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="logrotate.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="logrotate.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="logrotate.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="logrotate.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="logrotate.timer",state="active",type=""} 1
+node_systemd_unit_state{name="logrotate.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="logrotate.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="logrotate.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="man-db.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="man-db.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="man-db.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="man-db.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="man-db.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="man-db.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="man-db.timer",state="active",type=""} 1
+node_systemd_unit_state{name="man-db.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="man-db.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="man-db.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="modprobe@configfs.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@configfs.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@configfs.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@configfs.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@configfs.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="modprobe@dm_mod.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@dm_mod.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@dm_mod.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@dm_mod.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@dm_mod.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="modprobe@drm.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@drm.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@drm.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@drm.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@drm.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="modprobe@efi_pstore.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@efi_pstore.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@efi_pstore.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@efi_pstore.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@efi_pstore.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="modprobe@fuse.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@fuse.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@fuse.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@fuse.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@fuse.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="modprobe@loop.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@loop.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@loop.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@loop.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="modprobe@loop.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="motd-news.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="motd-news.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="motd-news.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="motd-news.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="motd-news.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="motd-news.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="motd-news.timer",state="active",type=""} 1
+node_systemd_unit_state{name="motd-news.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="motd-news.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="motd-news.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="netplan-configure.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-configure.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="netplan-configure.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-configure.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-configure.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-ovs-cleanup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-ovs-cleanup.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-ovs-cleanup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-ovs-cleanup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="netplan-ovs-cleanup.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="networkd-dispatcher.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="networkd-dispatcher.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="networkd-dispatcher.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="networkd-dispatcher.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="networkd-dispatcher.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="nginx.service",state="activating",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="active",type="forking"} 1
+node_systemd_unit_state{name="nginx.service",state="deactivating",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="failed",type="forking"} 0
+node_systemd_unit_state{name="nginx.service",state="inactive",type="forking"} 0
+node_systemd_unit_state{name="openipmi.service",state="activating",type="forking"} 0
+node_systemd_unit_state{name="openipmi.service",state="active",type="forking"} 0
+node_systemd_unit_state{name="openipmi.service",state="deactivating",type="forking"} 0
+node_systemd_unit_state{name="openipmi.service",state="failed",type="forking"} 0
+node_systemd_unit_state{name="openipmi.service",state="inactive",type="forking"} 1
+node_systemd_unit_state{name="polkit-agent-helper.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="polkit-agent-helper.socket",state="active",type=""} 1
+node_systemd_unit_state{name="polkit-agent-helper.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="polkit-agent-helper.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="polkit-agent-helper.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="polkit.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="polkit.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="polkit.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="polkit.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="polkit.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="prometheus-node-exporter-apt.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.timer",state="active",type=""} 1
+node_systemd_unit_state{name="prometheus-node-exporter-apt.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-apt.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.timer",state="active",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-ipmitool-sensor.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.timer",state="active",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-mellanox-hca-temp.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.timer",state="active",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-nvme.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.timer",state="active",type=""} 1
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter-smartmon.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="prometheus-node-exporter.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="prometheus-node-exporter.service",state="active",type="simple"} 1
+node_systemd_unit_state{name="prometheus-node-exporter.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="prometheus-node-exporter.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="prometheus-node-exporter.service",state="inactive",type="simple"} 0
+node_systemd_unit_state{name="prometheus.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="prometheus.service",state="active",type="simple"} 1
+node_systemd_unit_state{name="prometheus.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="prometheus.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="prometheus.service",state="inactive",type="simple"} 0
+node_systemd_unit_state{name="rc-local.service",state="activating",type="forking"} 0
+node_systemd_unit_state{name="rc-local.service",state="active",type="forking"} 0
+node_systemd_unit_state{name="rc-local.service",state="deactivating",type="forking"} 0
+node_systemd_unit_state{name="rc-local.service",state="failed",type="forking"} 0
+node_systemd_unit_state{name="rc-local.service",state="inactive",type="forking"} 1
+node_systemd_unit_state{name="rescue.service",state="activating",type="idle"} 0
+node_systemd_unit_state{name="rescue.service",state="active",type="idle"} 0
+node_systemd_unit_state{name="rescue.service",state="deactivating",type="idle"} 0
+node_systemd_unit_state{name="rescue.service",state="failed",type="idle"} 0
+node_systemd_unit_state{name="rescue.service",state="inactive",type="idle"} 1
+node_systemd_unit_state{name="rsyslog.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="rsyslog.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="rsyslog.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="rsyslog.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="rsyslog.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="setvtrgb.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="setvtrgb.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="setvtrgb.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="setvtrgb.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="setvtrgb.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="smartmontools.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="smartmontools.service",state="active",type="notify"} 0
+node_systemd_unit_state{name="smartmontools.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="smartmontools.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="smartmontools.service",state="inactive",type="notify"} 1
+node_systemd_unit_state{name="snapd.apparmor.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.apparmor.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.apparmor.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.apparmor.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.apparmor.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.autoimport.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.autoimport.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.autoimport.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.autoimport.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.autoimport.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.core-fixup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.core-fixup.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.core-fixup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.core-fixup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.core-fixup.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.failure.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.failure.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.failure.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.failure.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.failure.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.recovery-chooser-trigger.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.recovery-chooser-trigger.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.recovery-chooser-trigger.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.recovery-chooser-trigger.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.recovery-chooser-trigger.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.seeded.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.seeded.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.seeded.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.seeded.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.seeded.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="snapd.service",state="active",type="notify"} 0
+node_systemd_unit_state{name="snapd.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="snapd.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="snapd.service",state="inactive",type="notify"} 1
+node_systemd_unit_state{name="snapd.snap-repair.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.snap-repair.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.snap-repair.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.snap-repair.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.snap-repair.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="snapd.snap-repair.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="snapd.snap-repair.timer",state="active",type=""} 0
+node_systemd_unit_state{name="snapd.snap-repair.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="snapd.snap-repair.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="snapd.snap-repair.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="snapd.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="snapd.socket",state="active",type=""} 1
+node_systemd_unit_state{name="snapd.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="snapd.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="snapd.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="snapd.system-shutdown.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.system-shutdown.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.system-shutdown.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.system-shutdown.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="snapd.system-shutdown.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="ssh.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="ssh.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="ssh.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="ssh.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="ssh.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="ssh.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="ssh.socket",state="active",type=""} 1
+node_systemd_unit_state{name="ssh.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="ssh.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="ssh.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="sshd-keygen.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="sshd-keygen.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="sshd-keygen.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="sshd-keygen.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="sshd-keygen.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="sshd-unix-local.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="sshd-unix-local.socket",state="active",type=""} 0
+node_systemd_unit_state{name="sshd-unix-local.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="sshd-unix-local.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="sshd-unix-local.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="sshd@sshd-keygen.service",state="activating",type="exec"} 0
+node_systemd_unit_state{name="sshd@sshd-keygen.service",state="active",type="exec"} 0
+node_systemd_unit_state{name="sshd@sshd-keygen.service",state="deactivating",type="exec"} 0
+node_systemd_unit_state{name="sshd@sshd-keygen.service",state="failed",type="exec"} 0
+node_systemd_unit_state{name="sshd@sshd-keygen.service",state="inactive",type="exec"} 1
+node_systemd_unit_state{name="syslog.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="syslog.socket",state="active",type=""} 1
+node_systemd_unit_state{name="syslog.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="syslog.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="syslog.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-console.path",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-console.path",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-ask-password-console.path",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-console.path",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-console.path",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-console.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-console.service",state="active",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-console.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-console.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-console.service",state="inactive",type="notify"} 1
+node_systemd_unit_state{name="systemd-ask-password-wall.path",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.path",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-ask-password-wall.path",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.path",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.path",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.service",state="active",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="systemd-ask-password-wall.service",state="inactive",type="notify"} 1
+node_systemd_unit_state{name="systemd-ask-password.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-ask-password.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-ask-password.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-battery-check.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-battery-check.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-battery-check.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-battery-check.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-battery-check.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-binfmt.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-binfmt.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-binfmt.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-binfmt.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-binfmt.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-bsod.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="systemd-bsod.service",state="active",type="simple"} 0
+node_systemd_unit_state{name="systemd-bsod.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="systemd-bsod.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="systemd-bsod.service",state="inactive",type="simple"} 1
+node_systemd_unit_state{name="systemd-confext-initrd.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext-initrd.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext-initrd.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext-initrd.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext-initrd.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-confext.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-confext.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-creds.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-creds.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-creds.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-creds.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-creds.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-factory-reset.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-factory-reset.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-factory-reset.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-factory-reset.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-factory-reset.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-firstboot.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-firstboot.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-firstboot.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-firstboot.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-firstboot.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-fsck-root.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-fsck-root.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-fsck-root.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-fsck-root.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-fsck-root.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-hibernate-clear.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-clear.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-clear.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-clear.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-clear.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-hibernate-resume.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-resume.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-resume.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-resume.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hibernate-resume.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-hostnamed.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="systemd-hostnamed.service",state="active",type="notify"} 0
+node_systemd_unit_state{name="systemd-hostnamed.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="systemd-hostnamed.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="systemd-hostnamed.service",state="inactive",type="notify"} 1
+node_systemd_unit_state{name="systemd-hostnamed.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-hostnamed.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-hostnamed.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-hostnamed.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-hostnamed.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-hwdb-update.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hwdb-update.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hwdb-update.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hwdb-update.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-hwdb-update.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-journal-catalog-update.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-catalog-update.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-journal-catalog-update.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-catalog-update.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-catalog-update.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-flush.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-flush.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-journal-flush.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-flush.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journal-flush.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-journald-audit.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-journald-audit.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-journald-audit.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-journald-audit.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-journald-audit.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-journald-dev-log.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-journald-dev-log.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-journald-dev-log.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-journald-dev-log.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-journald-dev-log.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-journald.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-journald.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="systemd-journald.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-journald.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-journald.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-journald.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-journald.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-journald.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-journald.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-journald.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-logind-varlink.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-logind-varlink.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-logind-varlink.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-logind-varlink.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-logind-varlink.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-logind.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-logind.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="systemd-logind.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-logind.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-logind.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-machine-id-commit.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-machine-id-commit.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-machine-id-commit.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-machine-id-commit.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-machine-id-commit.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-modules-load.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-modules-load.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-modules-load.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-modules-load.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-modules-load.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-mute-console.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-mute-console.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-mute-console.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-mute-console.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-mute-console.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-persistent-storage.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-networkd-persistent-storage.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-networkd-persistent-storage.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-networkd-persistent-storage.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-networkd-persistent-storage.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-networkd-resolve-hook.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-resolve-hook.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-resolve-hook.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-resolve-hook.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-resolve-hook.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-networkd-varlink.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-varlink.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-varlink.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-varlink.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-networkd-varlink.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-networkd.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-networkd.service",state="active",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-networkd.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-networkd.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-networkd.service",state="inactive",type="notify-reload"} 1
+node_systemd_unit_state{name="systemd-networkd.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-networkd.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-networkd.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-networkd.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-pcrextend.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-pcrextend.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-pcrextend.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-pcrextend.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-pcrextend.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-pcrlock.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-pcrlock.socket",state="active",type=""} 0
+node_systemd_unit_state{name="systemd-pcrlock.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-pcrlock.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-pcrlock.socket",state="inactive",type=""} 1
+node_systemd_unit_state{name="systemd-pcrmachine.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrmachine.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrmachine.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrmachine.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrmachine.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pcrnvdone.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrnvdone.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrnvdone.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrnvdone.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrnvdone.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pcrphase-initrd.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-initrd.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-initrd.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-initrd.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-initrd.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pcrphase-sysinit.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-sysinit.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-sysinit.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-sysinit.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase-sysinit.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pcrphase.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrphase.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pcrproduct.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrproduct.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrproduct.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrproduct.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pcrproduct.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-pstore.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pstore.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pstore.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pstore.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-pstore.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-quotacheck-root.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-quotacheck-root.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-quotacheck-root.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-quotacheck-root.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-quotacheck-root.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-random-seed.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-random-seed.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-random-seed.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-random-seed.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-random-seed.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-remount-fs.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-remount-fs.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-remount-fs.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-remount-fs.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-remount-fs.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-resolved-monitor.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-monitor.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-resolved-monitor.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-monitor.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-monitor.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-varlink.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-varlink.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-resolved-varlink.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-varlink.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-resolved-varlink.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-resolved.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-resolved.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="systemd-resolved.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-resolved.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-resolved.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-soft-reboot.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-soft-reboot.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-soft-reboot.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-soft-reboot.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-soft-reboot.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-sysctl.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysctl.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-sysctl.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysctl.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysctl.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext-initrd.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext-initrd.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext-initrd.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext-initrd.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext-initrd.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-sysext.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysext.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-sysext.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-sysext.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-sysext.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-sysext.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-sysext.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-sysusers.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysusers.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-sysusers.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysusers.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-sysusers.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-tmpfiles-clean.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.timer",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-tmpfiles-clean.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-tmpfiles-clean.timer",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev-early.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev-early.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev-early.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev-early.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev-early.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup-dev.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-tmpfiles-setup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tmpfiles-setup.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup-early.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup-early.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup-early.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup-early.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup-early.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-tpm2-setup.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-tpm2-setup.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-udev-load-credentials.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-load-credentials.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-udev-load-credentials.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-load-credentials.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-load-credentials.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-settle.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-settle.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-settle.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-settle.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-settle.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-udev-trigger.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-trigger.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-udev-trigger.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-trigger.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udev-trigger.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-udevd-control.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-control.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-udevd-control.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-control.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-control.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-kernel.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-kernel.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-udevd-kernel.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-kernel.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-kernel.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-varlink.socket",state="activating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-varlink.socket",state="active",type=""} 1
+node_systemd_unit_state{name="systemd-udevd-varlink.socket",state="deactivating",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-varlink.socket",state="failed",type=""} 0
+node_systemd_unit_state{name="systemd-udevd-varlink.socket",state="inactive",type=""} 0
+node_systemd_unit_state{name="systemd-udevd.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-udevd.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="systemd-udevd.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-udevd.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-udevd.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="systemd-update-done.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-update-done.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-update-done.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-update-done.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-update-done.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-user-sessions.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-user-sessions.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="systemd-user-sessions.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-user-sessions.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="systemd-user-sessions.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="ua-reboot-cmds.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="ua-reboot-cmds.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="ua-reboot-cmds.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="ua-reboot-cmds.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="ua-reboot-cmds.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="ua-timer.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="ua-timer.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="ua-timer.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="ua-timer.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="ua-timer.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="ua-timer.timer",state="activating",type=""} 0
+node_systemd_unit_state{name="ua-timer.timer",state="active",type=""} 0
+node_systemd_unit_state{name="ua-timer.timer",state="deactivating",type=""} 0
+node_systemd_unit_state{name="ua-timer.timer",state="failed",type=""} 0
+node_systemd_unit_state{name="ua-timer.timer",state="inactive",type=""} 1
+node_systemd_unit_state{name="ubuntu-advantage.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="ubuntu-advantage.service",state="active",type="simple"} 0
+node_systemd_unit_state{name="ubuntu-advantage.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="ubuntu-advantage.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="ubuntu-advantage.service",state="inactive",type="simple"} 1
+node_systemd_unit_state{name="ubuntu-fan.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="ubuntu-fan.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="ubuntu-fan.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="ubuntu-fan.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="ubuntu-fan.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="ufw.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="ufw.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="ufw.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="ufw.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="ufw.service",state="inactive",type="oneshot"} 1
+node_systemd_unit_state{name="unattended-upgrades.service",state="activating",type="simple"} 0
+node_systemd_unit_state{name="unattended-upgrades.service",state="active",type="simple"} 1
+node_systemd_unit_state{name="unattended-upgrades.service",state="deactivating",type="simple"} 0
+node_systemd_unit_state{name="unattended-upgrades.service",state="failed",type="simple"} 0
+node_systemd_unit_state{name="unattended-upgrades.service",state="inactive",type="simple"} 0
+node_systemd_unit_state{name="user-runtime-dir@1000.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="user-runtime-dir@1000.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="user-runtime-dir@1000.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="user-runtime-dir@1000.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="user-runtime-dir@1000.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="user@1000.service",state="activating",type="notify-reload"} 0
+node_systemd_unit_state{name="user@1000.service",state="active",type="notify-reload"} 1
+node_systemd_unit_state{name="user@1000.service",state="deactivating",type="notify-reload"} 0
+node_systemd_unit_state{name="user@1000.service",state="failed",type="notify-reload"} 0
+node_systemd_unit_state{name="user@1000.service",state="inactive",type="notify-reload"} 0
+node_systemd_unit_state{name="wsl-mnt-guard.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="wsl-mnt-guard.service",state="active",type="oneshot"} 1
+node_systemd_unit_state{name="wsl-mnt-guard.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="wsl-mnt-guard.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="wsl-mnt-guard.service",state="inactive",type="oneshot"} 0
+node_systemd_unit_state{name="wsl-pro.service",state="activating",type="notify"} 0
+node_systemd_unit_state{name="wsl-pro.service",state="active",type="notify"} 1
+node_systemd_unit_state{name="wsl-pro.service",state="deactivating",type="notify"} 0
+node_systemd_unit_state{name="wsl-pro.service",state="failed",type="notify"} 0
+node_systemd_unit_state{name="wsl-pro.service",state="inactive",type="notify"} 0
+node_systemd_unit_state{name="wslg.service",state="activating",type="oneshot"} 0
+node_systemd_unit_state{name="wslg.service",state="active",type="oneshot"} 0
+node_systemd_unit_state{name="wslg.service",state="deactivating",type="oneshot"} 0
+node_systemd_unit_state{name="wslg.service",state="failed",type="oneshot"} 0
+node_systemd_unit_state{name="wslg.service",state="inactive",type="oneshot"} 1
+# HELP node_systemd_units Summary of systemd unit states
+# TYPE node_systemd_units gauge
+node_systemd_units{state="activating"} 0
+node_systemd_units{state="active"} 243
+node_systemd_units{state="deactivating"} 0
+node_systemd_units{state="failed"} 0
+node_systemd_units{state="inactive"} 151
+# HELP node_systemd_version Detected systemd version
+# TYPE node_systemd_version gauge
+node_systemd_version{version="259.5-0ubuntu3.4"} 259.5
+# HELP node_systemd_virtualization_info Detected virtualization technology
+# TYPE node_systemd_virtualization_info gauge
+node_systemd_virtualization_info{virtualization_type="wsl"} 1
+# HELP node_textfile_mtime_seconds Unixtime mtime of textfiles successfully read.
+# TYPE node_textfile_mtime_seconds gauge
+node_textfile_mtime_seconds{file="/var/lib/prometheus/node-exporter/apt.prom"} 1.796150536e+09
+node_textfile_mtime_seconds{file="/var/lib/prometheus/node-exporter/smartmon.prom"} 1.796150534e+09
+# HELP node_textfile_scrape_error 1 if there was an error opening or reading a file, 0 otherwise
+# TYPE node_textfile_scrape_error gauge
+node_textfile_scrape_error 0
+# HELP node_time_clocksource_available_info Available clocksources read from '/sys/devices/system/clocksource'.
+# TYPE node_time_clocksource_available_info gauge
+node_time_clocksource_available_info{clocksource="acpi_pm",device="0"} 1
+node_time_clocksource_available_info{clocksource="hyperv_clocksource_msr",device="0"} 1
+node_time_clocksource_available_info{clocksource="hyperv_clocksource_tsc_page",device="0"} 1
+node_time_clocksource_available_info{clocksource="tsc",device="0"} 1
+# HELP node_time_clocksource_current_info Current clocksource read from '/sys/devices/system/clocksource'.
+# TYPE node_time_clocksource_current_info gauge
+node_time_clocksource_current_info{clocksource="tsc",device="0"} 1
+# HELP node_time_seconds System time in seconds since epoch (1970).
+# TYPE node_time_seconds gauge
+node_time_seconds 1.7961505682016895e+09
+# HELP node_time_zone_offset_seconds System time zone offset in seconds.
+# TYPE node_time_zone_offset_seconds gauge
+node_time_zone_offset_seconds{time_zone="UTC"} 0
+# HELP node_timex_estimated_error_seconds Estimated error in seconds.
+# TYPE node_timex_estimated_error_seconds gauge
+node_timex_estimated_error_seconds 4e-06
+# HELP node_timex_frequency_adjustment_ratio Local clock frequency adjustment.
+# TYPE node_timex_frequency_adjustment_ratio gauge
+node_timex_frequency_adjustment_ratio 0.9999996217041016
+# HELP node_timex_loop_time_constant Phase-locked loop time constant.
+# TYPE node_timex_loop_time_constant gauge
+node_timex_loop_time_constant 2
+# HELP node_timex_maxerror_seconds Maximum error in seconds.
+# TYPE node_timex_maxerror_seconds gauge
+node_timex_maxerror_seconds 0.002013
+# HELP node_timex_offset_seconds Time offset in between local system and reference clock.
+# TYPE node_timex_offset_seconds gauge
+node_timex_offset_seconds 0
+# HELP node_timex_pps_calibration_total Pulse per second count of calibration intervals.
+# TYPE node_timex_pps_calibration_total counter
+node_timex_pps_calibration_total 0
+# HELP node_timex_pps_error_total Pulse per second count of calibration errors.
+# TYPE node_timex_pps_error_total counter
+node_timex_pps_error_total 0
+# HELP node_timex_pps_frequency_hertz Pulse per second frequency.
+# TYPE node_timex_pps_frequency_hertz gauge
+node_timex_pps_frequency_hertz 0
+# HELP node_timex_pps_jitter_seconds Pulse per second jitter.
+# TYPE node_timex_pps_jitter_seconds gauge
+node_timex_pps_jitter_seconds 0
+# HELP node_timex_pps_jitter_total Pulse per second count of jitter limit exceeded events.
+# TYPE node_timex_pps_jitter_total counter
+node_timex_pps_jitter_total 0
+# HELP node_timex_pps_shift_seconds Pulse per second interval duration.
+# TYPE node_timex_pps_shift_seconds gauge
+node_timex_pps_shift_seconds 0
+# HELP node_timex_pps_stability_exceeded_total Pulse per second count of stability limit exceeded events.
+# TYPE node_timex_pps_stability_exceeded_total counter
+node_timex_pps_stability_exceeded_total 0
+# HELP node_timex_pps_stability_hertz Pulse per second stability, average of recent frequency changes.
+# TYPE node_timex_pps_stability_hertz gauge
+node_timex_pps_stability_hertz 0
+# HELP node_timex_status Value of the status array bits.
+# TYPE node_timex_status gauge
+node_timex_status 0
+# HELP node_timex_sync_status Is clock synchronized to a reliable server (1 = yes, 0 = no).
+# TYPE node_timex_sync_status gauge
+node_timex_sync_status 1
+# HELP node_timex_tai_offset_seconds International Atomic Time (TAI) offset.
+# TYPE node_timex_tai_offset_seconds gauge
+node_timex_tai_offset_seconds 37
+# HELP node_timex_tick_seconds Seconds between clock ticks.
+# TYPE node_timex_tick_seconds gauge
+node_timex_tick_seconds 0.01
+# HELP node_udp_queues Number of allocated memory in the kernel for UDP datagrams in bytes.
+# TYPE node_udp_queues gauge
+node_udp_queues{ip="v4",queue="rx"} 0
+node_udp_queues{ip="v4",queue="tx"} 0
+node_udp_queues{ip="v6",queue="rx"} 0
+node_udp_queues{ip="v6",queue="tx"} 0
+# HELP node_uname_info Labeled system information as provided by the uname system call.
+# TYPE node_uname_info gauge
+node_uname_info{domainname="localdomain",machine="x86_64",nodename="DESKTOP-HP3FFE2",release="6.18.58.1-microsoft-standard-WSL2",sysname="Linux",version="#1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026"} 1
+# HELP node_vmstat_oom_kill /proc/vmstat information field oom_kill.
+# TYPE node_vmstat_oom_kill untyped
+node_vmstat_oom_kill 0
+# HELP node_vmstat_pgfault /proc/vmstat information field pgfault.
+# TYPE node_vmstat_pgfault untyped
+node_vmstat_pgfault 3.016984e+06
+# HELP node_vmstat_pgmajfault /proc/vmstat information field pgmajfault.
+# TYPE node_vmstat_pgmajfault untyped
+node_vmstat_pgmajfault 1313
+# HELP node_vmstat_pgpgin /proc/vmstat information field pgpgin.
+# TYPE node_vmstat_pgpgin untyped
+node_vmstat_pgpgin 952220
+# HELP node_vmstat_pgpgout /proc/vmstat information field pgpgout.
+# TYPE node_vmstat_pgpgout untyped
+node_vmstat_pgpgout 1.6178208e+07
+# HELP node_vmstat_pswpin /proc/vmstat information field pswpin.
+# TYPE node_vmstat_pswpin untyped
+node_vmstat_pswpin 0
+# HELP node_vmstat_pswpout /proc/vmstat information field pswpout.
+# TYPE node_vmstat_pswpout untyped
+node_vmstat_pswpout 0
+# HELP process_cpu_seconds_total Total user and system CPU time spent in seconds.
+# TYPE process_cpu_seconds_total counter
+process_cpu_seconds_total 50.23
+# HELP process_max_fds Maximum number of open file descriptors.
+# TYPE process_max_fds gauge
+process_max_fds 1.048575e+06
+# HELP process_network_receive_bytes_total Number of bytes received by the process over the network.
+# TYPE process_network_receive_bytes_total counter
+process_network_receive_bytes_total 1.99765497e+08
+# HELP process_network_transmit_bytes_total Number of bytes sent by the process over the network.
+# TYPE process_network_transmit_bytes_total counter
+process_network_transmit_bytes_total 4.87232e+06
+# HELP process_open_fds Number of open file descriptors.
+# TYPE process_open_fds gauge
+process_open_fds 8
+# HELP process_resident_memory_bytes Resident memory size in bytes.
+# TYPE process_resident_memory_bytes gauge
+process_resident_memory_bytes 2.5317376e+07
+# HELP process_start_time_seconds Start time of the process since unix epoch in seconds.
+# TYPE process_start_time_seconds gauge
+process_start_time_seconds 1.79614961038e+09
+# HELP process_virtual_memory_bytes Virtual memory size in bytes.
+# TYPE process_virtual_memory_bytes gauge
+process_virtual_memory_bytes 1.728954368e+09
+# HELP process_virtual_memory_max_bytes Maximum amount of virtual memory available in bytes.
+# TYPE process_virtual_memory_max_bytes gauge
+process_virtual_memory_max_bytes 1.8446744073709552e+19
+# HELP promhttp_metric_handler_errors_total Total number of internal errors encountered by the promhttp metric handler.
+# TYPE promhttp_metric_handler_errors_total counter
+promhttp_metric_handler_errors_total{cause="encoding"} 0
+promhttp_metric_handler_errors_total{cause="gathering"} 0
+# HELP promhttp_metric_handler_requests_in_flight Current number of scrapes being served.
+# TYPE promhttp_metric_handler_requests_in_flight gauge
+promhttp_metric_handler_requests_in_flight 1
+# HELP promhttp_metric_handler_requests_total Total number of scrapes by HTTP status code.
+# TYPE promhttp_metric_handler_requests_total counter
+promhttp_metric_handler_requests_total{code="200"} 62
+promhttp_metric_handler_requests_total{code="500"} 0
+promhttp_metric_handler_requests_total{code="503"} 0
+# HELP smartmon_device_active SMART metric device_active
+# TYPE smartmon_device_active gauge
+smartmon_device_active{disk="/dev/sda",type="scsi"} 1
+smartmon_device_active{disk="/dev/sdb",type="scsi"} 1
+smartmon_device_active{disk="/dev/sdc",type="scsi"} 1
+smartmon_device_active{disk="/dev/sdd",type="scsi"} 1
+# HELP smartmon_device_info SMART metric device_info
+# TYPE smartmon_device_info gauge
+smartmon_device_info{device_model="",disk="/dev/sda",firmware_version="",lun_id="",model_family="",product="Virtual Disk",revision="1.0",serial_number="",type="scsi",vendor="Msft"} 1
+smartmon_device_info{device_model="",disk="/dev/sdb",firmware_version="",lun_id="",model_family="",product="Virtual Disk",revision="1.0",serial_number="",type="scsi",vendor="Msft"} 1
+smartmon_device_info{device_model="",disk="/dev/sdc",firmware_version="",lun_id="",model_family="",product="Virtual Disk",revision="1.0",serial_number="",type="scsi",vendor="Msft"} 1
+smartmon_device_info{device_model="",disk="/dev/sdd",firmware_version="",lun_id="",model_family="",product="Virtual Disk",revision="1.0",serial_number="",type="scsi",vendor="Msft"} 1
+# HELP smartmon_device_smart_available SMART metric device_smart_available
+# TYPE smartmon_device_smart_available gauge
+smartmon_device_smart_available{disk="/dev/sda",type="scsi"} 0
+smartmon_device_smart_available{disk="/dev/sdb",type="scsi"} 0
+smartmon_device_smart_available{disk="/dev/sdc",type="scsi"} 0
+smartmon_device_smart_available{disk="/dev/sdd",type="scsi"} 0
+# HELP smartmon_device_smart_enabled SMART metric device_smart_enabled
+# TYPE smartmon_device_smart_enabled gauge
+smartmon_device_smart_enabled{disk="/dev/sda",type="scsi"} 0
+smartmon_device_smart_enabled{disk="/dev/sdb",type="scsi"} 0
+smartmon_device_smart_enabled{disk="/dev/sdc",type="scsi"} 0
+smartmon_device_smart_enabled{disk="/dev/sdd",type="scsi"} 0
+# HELP smartmon_device_smart_healthy SMART metric device_smart_healthy
+# TYPE smartmon_device_smart_healthy gauge
+smartmon_device_smart_healthy{disk="/dev/sda",type="scsi"} 0
+smartmon_device_smart_healthy{disk="/dev/sdb",type="scsi"} 0
+smartmon_device_smart_healthy{disk="/dev/sdc",type="scsi"} 0
+smartmon_device_smart_healthy{disk="/dev/sdd",type="scsi"} 0
+# HELP smartmon_smartctl_run SMART metric smartctl_run
+# TYPE smartmon_smartctl_run gauge
+smartmon_smartctl_run{disk="/dev/sda",type="scsi"} 1.796150527e+09
+smartmon_smartctl_run{disk="/dev/sdb",type="scsi"} 1.796150528e+09
+smartmon_smartctl_run{disk="/dev/sdc",type="scsi"} 1.796150531e+09
+smartmon_smartctl_run{disk="/dev/sdd",type="scsi"} 1.796150532e+09
+# HELP smartmon_smartctl_version SMART metric smartctl_version
+# TYPE smartmon_smartctl_version gauge
+smartmon_smartctl_version{version="7.5"} 1

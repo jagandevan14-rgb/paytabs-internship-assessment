@@ -1,4 +1,4 @@
-# Evidence collection (pending)
+# Evidence collection - Ubuntu WSL2 implementation
 
 Run on your VM, not the development container. Save real outputs using `command 2>&1 | tee evidence/NAME.txt` and screenshots using your host screenshot tool. Do not capture passwords, private keys or tokens. Review output before publishing.
 

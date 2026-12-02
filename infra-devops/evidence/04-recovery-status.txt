@@ -1,0 +1,20 @@
+● nginx.service - A high performance web server and a reverse proxy server
+     Loaded: loaded (/usr/lib/systemd/system/nginx.service; enabled; preset: enabled)
+     Active: active (running) since Tue 2026-12-01 18:28:52 UTC; 20s ago
+ Invocation: 2d56816d3ae34c65a521fd39aaeae799
+       Docs: man:nginx(8)
+    Process: 6262 ExecStartPre=/usr/sbin/nginx -t -q -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+    Process: 6264 ExecStart=/usr/sbin/nginx -g daemon on; master_process on; (code=exited, status=0/SUCCESS)
+   Main PID: 6265 (nginx)
+      Tasks: 5 (limit: 2133)
+     Memory: 4.9M (peak: 5.1M)
+        CPU: 301ms
+     CGroup: /system.slice/nginx.service
+             ├─6265 "nginx: master process /usr/sbin/nginx -g daemon on; master_process on;"
+             ├─6266 "nginx: worker process"
+             ├─6267 "nginx: worker process"
+             ├─6268 "nginx: worker process"
+             └─6270 "nginx: worker process"
+
+Dec 01 18:28:52 DESKTOP-HP3FFE2 systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 01 18:28:52 DESKTOP-HP3FFE2 systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.

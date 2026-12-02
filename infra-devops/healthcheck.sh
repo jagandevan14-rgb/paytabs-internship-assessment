@@ -5,7 +5,7 @@ read -r t1 i1 < <(cpu)
 sleep 1
 read -r t2 i2 < <(cpu)
 printf 'Server Health Report\n----------------------\nHostname : %s\nUptime : %s\n' "$(hostname)" "$(uptime -p)"
-awk -v t="$((t2-t1))" -v i="$((i2-i1))" 'BEGIN {printf "CPU Usage : %.1f%%\n", t>0?100*(t-i)/t:0}'
+awk -v t="$((t2-t1))" -v i="$((i2-i1))" 'BEGIN {printf "CPU Usage : %.1f%%\n", (t>0?100*(t-i)/t:0)}'
 awk '/^MemTotal:/ {t=$2} /^MemAvailable:/ {a=$2} END {printf "Memory Usage : %.1f%%\n",100*(t-a)/t}' /proc/meminfo
 printf 'Disk Usage : %s\n' "$(df -P / | awk 'NR==2 {print $5}')"
 printf '\nServices\nNginx : '

@@ -1,0 +1,49 @@
+=== HOSTNAME ===
+server01
+=== FIREWALL ===
+Status: active
+Logging: on (low)
+Default: deny (incoming), allow (outgoing), deny (routed)
+New profiles: skip
+
+To                         Action      From
+--                         ------      ----
+22/tcp                     ALLOW IN    Anywhere                  
+80/tcp                     ALLOW IN    Anywhere                  
+443/tcp                    ALLOW IN    Anywhere                  
+22/tcp (v6)                ALLOW IN    Anywhere (v6)             
+80/tcp (v6)                ALLOW IN    Anywhere (v6)             
+443/tcp (v6)               ALLOW IN    Anywhere (v6)             
+
+=== SSH SECURITY ===
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+kbdinteractiveauthentication no
+=== NGINX CONFIGURATION ===
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+total 0
+lrwxrwxrwx 1 root root 34 Dec  2 05:28 paytabs -> /etc/nginx/sites-available/paytabs
+=== SERVICE STATUS ===
+active
+active
+active
+active
+active
+active
+active
+=== LISTENING PORTS ===
+LISTEN 0      4096        127.0.0.1:8080       0.0.0.0:*    users:(("docker-proxy",pid=9548,fd=7))                                                                                        
+LISTEN 0      4096        127.0.0.1:9090       0.0.0.0:*    users:(("prometheus",pid=8879,fd=6))                                                                                          
+LISTEN 0      4096        127.0.0.1:9100       0.0.0.0:*    users:(("prometheus-node",pid=8823,fd=3))                                                                                     
+LISTEN 0      4096        127.0.0.1:3000       0.0.0.0:*    users:(("grafana",pid=9052,fd=69))                                                                                            
+LISTEN 0      4096          0.0.0.0:22         0.0.0.0:*    users:(("sshd",pid=296,fd=3),("systemd",pid=1,fd=115))                                                                        
+LISTEN 0      511           0.0.0.0:80         0.0.0.0:*    users:(("nginx",pid=8569,fd=5),("nginx",pid=8568,fd=5),("nginx",pid=8567,fd=5),("nginx",pid=8566,fd=5),("nginx",pid=330,fd=5))
+LISTEN 0      4096             [::]:22            [::]:*    users:(("sshd",pid=296,fd=4),("systemd",pid=1,fd=116))                                                                        
+LISTEN 0      511              [::]:80            [::]:*    users:(("nginx",pid=8569,fd=6),("nginx",pid=8568,fd=6),("nginx",pid=8567,fd=6),("nginx",pid=8566,fd=6),("nginx",pid=330,fd=6))
+=== DOCKER RESTART POLICY ===
+unless-stopped
+=== EVIDENCE COUNT ===
+59
+=== EMPTY EVIDENCE FILES ===

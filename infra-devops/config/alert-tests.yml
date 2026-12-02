@@ -1,0 +1,19 @@
+rule_files:
+  - paytabs-alerts.yml
+
+evaluation_interval: 15s
+
+tests:
+  - interval: 15s
+    input_series:
+      - series: 'node_filesystem_avail_bytes{mountpoint="/"}'
+        values: '10+0x24'
+      - series: 'node_filesystem_size_bytes{mountpoint="/"}'
+        values: '100+0x24'
+
+    alert_rule_test:
+      - eval_time: 6m
+        alertname: LowDiskSpace
+        exp_alerts:
+          - exp_labels:
+              mountpoint: "/"

@@ -1,0 +1,21 @@
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "device": "/dev/sdd",
+                    "fstype": "ext4",
+                    "instance": "localhost:9100",
+                    "job": "node",
+                    "mountpoint": "/"
+                },
+                "value": [
+                    1796186956.576,
+                    "0.9470056035348271"
+                ]
+            }
+        ]
+    }
+}

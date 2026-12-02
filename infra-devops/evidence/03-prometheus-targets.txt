@@ -1,0 +1,58 @@
+{
+    "status": "success",
+    "data": {
+        "activeTargets": [
+            {
+                "discoveredLabels": {
+                    "__address__": "localhost:9100",
+                    "__metrics_path__": "/metrics",
+                    "__scheme__": "http",
+                    "__scrape_interval__": "15s",
+                    "__scrape_timeout__": "10s",
+                    "job": "node"
+                },
+                "labels": {
+                    "instance": "localhost:9100",
+                    "job": "node"
+                },
+                "scrapePool": "node",
+                "scrapeUrl": "http://localhost:9100/metrics",
+                "globalUrl": "http://DESKTOP-HP3FFE2:9100/metrics",
+                "lastError": "",
+                "lastScrape": "2026-12-01T18:42:54.528444872Z",
+                "lastScrapeDuration": 1.2723259900000001,
+                "health": "up",
+                "scrapeInterval": "15s",
+                "scrapeTimeout": "10s"
+            },
+            {
+                "discoveredLabels": {
+                    "__address__": "localhost:9090",
+                    "__metrics_path__": "/metrics",
+                    "__scheme__": "http",
+                    "__scrape_interval__": "5s",
+                    "__scrape_timeout__": "5s",
+                    "job": "prometheus"
+                },
+                "labels": {
+                    "instance": "localhost:9090",
+                    "job": "prometheus"
+                },
+                "scrapePool": "prometheus",
+                "scrapeUrl": "http://localhost:9090/metrics",
+                "globalUrl": "http://DESKTOP-HP3FFE2:9090/metrics",
+                "lastError": "",
+                "lastScrape": "2026-12-01T18:42:57.58705932Z",
+                "lastScrapeDuration": 0.181900754,
+                "health": "up",
+                "scrapeInterval": "5s",
+                "scrapeTimeout": "5s"
+            }
+        ],
+        "droppedTargets": [],
+        "droppedTargetCounts": {
+            "node": 0,
+            "prometheus": 0
+        }
+    }
+}

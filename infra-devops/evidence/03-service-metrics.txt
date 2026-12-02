@@ -1,0 +1,50 @@
+{
+    "status": "success",
+    "data": {
+        "resultType": "vector",
+        "result": [
+            {
+                "metric": {
+                    "__name__": "node_systemd_unit_state",
+                    "instance": "localhost:9100",
+                    "job": "node",
+                    "name": "nginx.service",
+                    "state": "active",
+                    "type": "forking"
+                },
+                "value": [
+                    1796188476.903,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "node_systemd_unit_state",
+                    "instance": "localhost:9100",
+                    "job": "node",
+                    "name": "rsyslog.service",
+                    "state": "active",
+                    "type": "notify"
+                },
+                "value": [
+                    1796188476.903,
+                    "1"
+                ]
+            },
+            {
+                "metric": {
+                    "__name__": "node_systemd_unit_state",
+                    "instance": "localhost:9100",
+                    "job": "node",
+                    "name": "ssh.service",
+                    "state": "active",
+                    "type": "notify"
+                },
+                "value": [
+                    1796188476.903,
+                    "1"
+                ]
+            }
+        ]
+    }
+}

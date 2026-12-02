@@ -1,0 +1,2 @@
+adminuser
+uid=1001(adminuser) gid=1001(adminuser) groups=1001(adminuser),27(sudo),100(users)

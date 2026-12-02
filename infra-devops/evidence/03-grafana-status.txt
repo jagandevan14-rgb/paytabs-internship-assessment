@@ -1,0 +1,13 @@
+● grafana-server.service - Grafana instance
+     Loaded: loaded (/usr/lib/systemd/system/grafana-server.service; enabled; preset: enabled)
+     Active: active (running) since Wed 2026-12-02 04:58:52 UTC; 7s ago
+ Invocation: 9065680a81104310801ea2c663bacf7e
+       Docs: http://docs.grafana.org
+   Main PID: 4426 (grafana)
+      Tasks: 7 (limit: 2133)
+     Memory: 279.7M (peak: 281.7M)
+        CPU: 7.094s
+     CGroup: /system.slice/grafana-server.service
+             └─4426 /usr/share/grafana/bin/grafana server --config=/etc/grafana/grafana.ini --pidfile=/run/grafana/grafana-server.pid --packaging=deb cfg:default.paths.logs=/var/log/grafana cfg:default.paths.data=/var/lib/grafana cfg:default.paths.plugins=/var/lib/grafana/plugins cfg:default.paths.provisioning=/etc/grafana/provisioning cfg:default.paths.bundled_plugins=/var/lib/grafana/plugins-bundled
+
+Dec 02 04:58:52 DESKTOP-HP3FFE2 systemd[1]: Started grafana-server.service - Grafana instance.
