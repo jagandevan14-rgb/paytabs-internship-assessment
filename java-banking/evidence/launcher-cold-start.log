@@ -1,0 +1,21 @@
+======================================
+        NOVALEDGER BANKING
+======================================
+Starting core...
+Waiting for core...
+core is UP.
+Starting gateway...
+Waiting for gateway...
+gateway is UP.
+Starting frontend...
+Waiting for frontend...
+frontend is UP.
+
+======================================
+ All NovaLedger services are UP
+======================================
+ Core Banking : 9092
+ Gateway      : 9091
+ Frontend     : 5173
+ Browser      : http://localhost:5173/
+======================================

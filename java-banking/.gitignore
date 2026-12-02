@@ -1,0 +1,44 @@
+# Java build files
+target/
+*.class
+*.jar
+*.war
+
+# React dependencies and build files
+node_modules/
+dist/
+.vite/
+coverage/
+
+# Security and credentials
+.env
+.env.*
+!.env.example
+secrets.env
+*.pem
+*.key
+*.p12
+*.jks
+*.keystore
+*cookies*.txt
+
+# IDE configuration
+.idea/
+.vscode/
+*.iml
+.classpath
+.project
+.settings/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary and runtime files
+*.pid
+*.tmp
+*.log
+*.jar.original
+
+# Retain assessment evidence logs
+!evidence/**/*.log

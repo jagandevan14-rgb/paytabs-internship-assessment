@@ -1,0 +1,24 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-02T12:01:22.402Z  INFO 5511 --- [novaledger-gateway] [           main] c.novaledger.gateway.GatewayApplication  : Starting GatewayApplication v1.0.0 using Java 21.0.13.1 with PID 5511 (/mnt/c/Users/My/Downloads/novaledger/gateway-service/target/gateway-service-1.0.0.jar started by my in /mnt/c/Users/My/Downloads/novaledger/gateway-service)
+2026-12-02T12:01:22.421Z  INFO 5511 --- [novaledger-gateway] [           main] c.novaledger.gateway.GatewayApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T12:01:30.162Z  INFO 5511 --- [novaledger-gateway] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9091 (http)
+2026-12-02T12:01:30.237Z  INFO 5511 --- [novaledger-gateway] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T12:01:30.238Z  INFO 5511 --- [novaledger-gateway] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-12-02T12:01:30.404Z  INFO 5511 --- [novaledger-gateway] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-02T12:01:30.408Z  INFO 5511 --- [novaledger-gateway] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 7546 ms
+2026-12-02T12:01:32.180Z  INFO 5511 --- [novaledger-gateway] [           main] eAuthenticationProviderManagerConfigurer : Global AuthenticationManager configured with AuthenticationProvider bean with name bankAuthenticationProvider
+2026-12-02T12:01:33.887Z  INFO 5511 --- [novaledger-gateway] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9091 (http) with context path '/'
+2026-12-02T12:01:34.330Z  INFO 5511 --- [novaledger-gateway] [           main] c.novaledger.gateway.GatewayApplication  : Started GatewayApplication in 14.357 seconds (process running for 21.97)
+2026-12-02T12:01:49.023Z  INFO 5511 --- [novaledger-gateway] [0.1-9091-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T12:01:49.035Z  INFO 5511 --- [novaledger-gateway] [0.1-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T12:01:49.063Z  INFO 5511 --- [novaledger-gateway] [0.1-9091-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 27 ms
+2026-12-02T12:07:46.893Z  WARN 5511 --- [novaledger-gateway] [0.1-9091-exec-6] o.a.c.util.SessionIdGeneratorBase        : Creation of SecureRandom instance for session ID generation using [SHA1PRNG] took [313] milliseconds.

@@ -1,0 +1,45 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.8)
+
+2026-12-02T08:01:49.056Z  INFO 27582 --- [novaledger-core] [           main] c.n.core.CoreBankingApplication          : Starting CoreBankingApplication v1.0.0 using Java 21.0.13.1 with PID 27582 (/mnt/c/Users/My/Downloads/novaledger/core-banking-service/target/core-banking-service-1.0.0.jar started by my in /mnt/c/Users/My/Downloads/novaledger/core-banking-service)
+2026-12-02T08:01:49.083Z  INFO 27582 --- [novaledger-core] [           main] c.n.core.CoreBankingApplication          : No active profile set, falling back to 1 default profile: "default"
+2026-12-02T08:01:55.971Z  INFO 27582 --- [novaledger-core] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-02T08:01:56.219Z  INFO 27582 --- [novaledger-core] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 187 ms. Found 2 JPA repository interfaces.
+2026-12-02T08:02:01.724Z  INFO 27582 --- [novaledger-core] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 9092 (http)
+2026-12-02T08:02:01.810Z  INFO 27582 --- [novaledger-core] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-02T08:02:01.810Z  INFO 27582 --- [novaledger-core] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.49]
+2026-12-02T08:02:01.935Z  INFO 27582 --- [novaledger-core] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-02T08:02:01.940Z  INFO 27582 --- [novaledger-core] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 12495 ms
+2026-12-02T08:02:02.768Z  INFO 27582 --- [novaledger-core] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-02T08:02:03.476Z  INFO 27582 --- [novaledger-core] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.36.Final
+2026-12-02T08:02:04.153Z  INFO 27582 --- [novaledger-core] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-02T08:02:10.172Z  INFO 27582 --- [novaledger-core] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-02T08:02:11.265Z  INFO 27582 --- [novaledger-core] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-02T08:02:23.411Z  INFO 27582 --- [novaledger-core] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection conn0: url=jdbc:h2:mem:novaledger user=SA
+2026-12-02T08:02:23.644Z  INFO 27582 --- [novaledger-core] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-02T08:02:25.577Z  INFO 27582 --- [novaledger-core] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 2.3.232
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-02T08:02:49.417Z  INFO 27582 --- [novaledger-core] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-02T08:02:49.845Z  INFO 27582 --- [novaledger-core] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-02T08:02:53.156Z  INFO 27582 --- [novaledger-core] [           main] o.s.d.j.r.query.QueryEnhancerFactory     : Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-12-02T08:03:04.044Z  INFO 27582 --- [novaledger-core] [           main] r$InitializeUserDetailsManagerConfigurer : Global AuthenticationManager configured with UserDetailsService bean with name users
+2026-12-02T08:03:20.716Z  INFO 27582 --- [novaledger-core] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 9092 (http) with context path '/'
+2026-12-02T08:03:22.018Z  INFO 27582 --- [novaledger-core] [           main] c.n.core.CoreBankingApplication          : Started CoreBankingApplication in 95.596 seconds (process running for 103.574)
+NovaLedger demo accounts initialized
+2026-12-02T08:05:42.361Z  INFO 27582 --- [novaledger-core] [0.1-9092-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-02T08:05:42.433Z  INFO 27582 --- [novaledger-core] [0.1-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-02T08:05:42.620Z  INFO 27582 --- [novaledger-core] [0.1-9092-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 185 ms
+2026-12-02T08:30:45.076Z  WARN 27582 --- [novaledger-core] [l-1:housekeeper] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=1m47s217ms132µs72ns).

@@ -1,0 +1,11 @@
+======================================
+       NOVALEDGER SHUTDOWN
+======================================
+frontend: Process identity mismatch. Skipping.
+Stopping gateway...
+gateway stopped.
+Stopping core...
+core stopped.
+======================================
+Shutdown check completed.
+Run bash scripts/status.sh to verify.

@@ -1,0 +1,10 @@
+========================================
+       NOVALEDGER SERVICE STATUS
+========================================
+SERVICE              PORT     STATUS
+Core Banking         9092     UP
+Gateway              9091     UP
+Frontend             5173     UP
+========================================
+Runtime logs: /home/my/.local/state/novaledger/logs
+Browser: http://localhost:5173/
