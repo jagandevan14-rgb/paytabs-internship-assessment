@@ -117,3 +117,27 @@ but is not sufficient for production PIN protection.
 
 NovaLedger is not PCI DSS certified.
 
+
+## Known limitation: PIN guessing and brute-force protection
+
+The public POST /transaction endpoint currently does not
+implement rate limiting, failed PIN attempt counters,
+temporary card lockouts, or brute-force detection.
+
+Although PINs are hashed using SHA-256 as required by the
+assessment, hashing alone does not prevent repeated online
+PIN guessing.
+
+This implementation is intended for a local educational
+proof of concept and must not be exposed as a production
+banking service.
+
+Production security improvements would include:
+
+- Per-card and per-client request rate limiting.
+- Failed authentication attempt monitoring.
+- Temporary lockouts with controlled recovery.
+- Progressive delays after failed PIN attempts.
+- Security alerts for suspicious transaction activity.
+- Production-grade PIN protection and verification.
+- TLS and authenticated transaction clients.

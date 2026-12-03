@@ -210,3 +210,9 @@ intended to process real payment card information.
 - [System Architecture](docs/ARCHITECTURE.md)
 - [Security Design](docs/SECURITY.md)
 - [Testing Report](docs/TESTING.md)
+
+## Assessment traceability
+
+- [Assessment test case mapping](docs/ASSESSMENT-TRACEABILITY.md)
+- [Security and known limitations](docs/SECURITY.md)
+- [UI screenshot evidence](evidence/screenshots/)
