@@ -34,11 +34,15 @@ type Transaction struct {
 	Status     string    `json:"status"`
 	Timestamp  time.Time `json:"timestamp"`
 }
+
+const maxUnknownAttempts = 100
+
 type Engine struct {
-	mu       sync.Mutex
-	cards    map[string]*Card
-	history  map[string][]Transaction
-	sequence uint64
+	unknownAttempts []Transaction
+	mu              sync.Mutex
+	cards           map[string]*Card
+	history         map[string][]Transaction
+	sequence        uint64
 }
 
 func newEngine() *Engine {
@@ -64,8 +68,21 @@ func (e *Engine) process(w http.ResponseWriter, r *http.Request) {
 	defer e.mu.Unlock()
 	e.sequence++
 	t := Transaction{fmt.Sprintf("TXN-%012d", e.sequence), q.CardNumber, q.Type, q.Amount, "FAILED", time.Now().UTC()}
-	defer func() { e.history[q.CardNumber] = append(e.history[q.CardNumber], t) }()
 	c, ok := e.cards[q.CardNumber]
+
+	defer func() {
+		if ok {
+			e.history[q.CardNumber] = append(e.history[q.CardNumber], t)
+			return
+		}
+
+		if len(e.unknownAttempts) >= maxUnknownAttempts {
+			copy(e.unknownAttempts, e.unknownAttempts[1:])
+			e.unknownAttempts[len(e.unknownAttempts)-1] = t
+		} else {
+			e.unknownAttempts = append(e.unknownAttempts, t)
+		}
+	}()
 	if !ok || c.Status != "ACTIVE" {
 		failure(w, 400, "05", "Invalid card")
 		return
