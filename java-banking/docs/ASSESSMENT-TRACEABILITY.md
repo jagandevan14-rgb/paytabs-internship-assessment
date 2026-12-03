@@ -18,7 +18,7 @@ requirements to NovaLedger's automated tests and UI evidence.
 
 ## Automated test locations
 
-- core-service/src/test/
+- core-banking-service/src/test/
 - gateway-service/src/test/
 
 ## UI evidence
@@ -34,7 +34,7 @@ transaction monitoring and Super Admin functionality.
 
 From the java-banking directory:
 
-    mvn -f core-service/pom.xml test
+    mvn -f core-banking-service/pom.xml test
     mvn -f gateway-service/pom.xml test
 
 ## Scope and limitations

@@ -1,40 +1,15 @@
+Date: 2026-12-03T07:20:37+00:00
+Command: sudo docker build -t paytabs-nginx:lab .
 DEPRECATED: The legacy builder is deprecated and will be removed in a future release.
             Install the buildx component to build images with BuildKit:
             https://docs.docker.com/go/buildx/
 
-Sending build context to Docker daemon  92.67kB
+Sending build context to Docker daemon   1.19MB
+
 Step 1/2 : FROM nginx:stable-alpine
-stable-alpine: Pulling from library/nginx
-881fc932939e: Pulling fs layer
-b127155b7468: Pulling fs layer
-0a2538e70241: Pulling fs layer
-4e8f70fb44a1: Pulling fs layer
-6b9af336fec6: Pulling fs layer
-1744e1e40983: Pulling fs layer
-9ef7ac29ea91: Pulling fs layer
-a15837cd0279: Pulling fs layer
-b2bd73ebb7c4: Download complete
-a15837cd0279: Download complete
-9ef7ac29ea91: Download complete
-1744e1e40983: Download complete
-4e8f70fb44a1: Download complete
-0a2538e70241: Download complete
-327442b4f62b: Download complete
-881fc932939e: Download complete
-881fc932939e: Pull complete
-6b9af336fec6: Download complete
-6b9af336fec6: Pull complete
-1744e1e40983: Pull complete
-0a2538e70241: Pull complete
-a15837cd0279: Pull complete
-9ef7ac29ea91: Pull complete
-4e8f70fb44a1: Pull complete
-b127155b7468: Download complete
-b127155b7468: Pull complete
-Digest: sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
-Status: Downloaded newer image for nginx:stable-alpine
  ---> 8eb04fe3b385
 Step 2/2 : COPY website/index.html /usr/share/nginx/html/index.html
+ ---> Using cache
  ---> 14aa040c116c
 Successfully built 14aa040c116c
-Successfully tagged paytabs-web:latest
+Successfully tagged paytabs-nginx:lab
