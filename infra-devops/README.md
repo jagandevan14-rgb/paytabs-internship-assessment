@@ -79,13 +79,13 @@ See `architecture.md`, this runbook, `monitoring.md` and `evidence/README.md`.
 ```bash
 sudo systemctl enable --now docker
 sudo docker build -t paytabs-nginx:lab .
-sudo docker run -d --name nginx-lab --restart unless-stopped -p 127.0.0.1:8080:80 paytabs-nginx:lab
+sudo docker run -d --name paytabs-web --restart unless-stopped -p 127.0.0.1:8080:80 paytabs-nginx:lab
 sudo docker ps
 curl -i http://127.0.0.1:8080
-sudo docker logs nginx-lab
-sudo docker inspect --format '{{.HostConfig.RestartPolicy.Name}}' nginx-lab
+sudo docker logs paytabs-web
+sudo docker inspect --format '{{.HostConfig.RestartPolicy.Name}}' paytabs-web
 ```
-Image: packaged application and dependencies. Container: running instance of an image. Port mapping: host 8080 forwards to container 80. Loopback binding deliberately differs from the PDF example to avoid exposing a fourth inbound port or Docker bypassing UFW. Logs: container stdout/stderr. Restart policy unless-stopped restarts after failures or daemon restart unless manually stopped. Cleanup: `sudo docker rm -f nginx-lab`.
+Image: packaged application and dependencies. Container: running instance of an image. Port mapping: host 8080 forwards to container 80. Loopback binding deliberately differs from the PDF example to avoid exposing a fourth inbound port or Docker bypassing UFW. Logs: container stdout/stderr. Restart policy unless-stopped restarts after failures or daemon restart unless manually stopped. Cleanup: `sudo docker rm -f paytabs-web`.
 
 ## Implementation Results
 
@@ -161,3 +161,31 @@ require further verification.
 Port 443 is permitted by the firewall,
 but TLS is not deployed.
 
+
+### Original assessment Docker command
+
+The assessment specifies:
+
+```sh
+docker run -d --name nginx -p 8080:80 nginx
+```
+
+The implemented WSL2 lab instead uses the custom image
+paytabs-nginx:lab, container paytabs-web, a loopback-only
+port binding, and an unless-stopped restart policy.
+
+The assessment command is included for reference and was
+not the exact deployment command used in this lab.
+
+Both deployments cannot use port 8080 simultaneously.
+
+### Alertmanager limitation
+
+Prometheus evaluates the three configured alert rules.
+Alertmanager is not deployed in this WSL2 lab.
+
+The unused Alertmanager endpoint on port 9093 has been
+removed from the Prometheus configuration.
+
+Alert evaluation is supported, but external alert
+notification delivery has not been implemented or verified.

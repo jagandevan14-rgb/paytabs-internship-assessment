@@ -1,1 +1,0 @@
-uid=1000(my) gid=1000(my) groups=1000(my),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users)
